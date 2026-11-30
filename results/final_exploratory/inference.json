@@ -1,0 +1,6166 @@
+{
+  "exploratory": true,
+  "bootstrap_replicates": 1000,
+  "method": "whole-patient multinomial bootstrap; fixed fits; independent A/B; pointwise linear percentile CI; excludes retraining and multiple-comparison correction",
+  "seeds": {
+    "7": {
+      "A_test": {
+        "utility": 0.23526517083120854,
+        "utility_interval": {
+          "ci95": [
+            0.16856351793373126,
+            0.29669025364843055
+          ],
+          "valid_replicates": 1000
+        },
+        "subgroups": {
+          "age:65plus": {
+            "patients": 1483,
+            "hours": 58858,
+            "septic_patients": 125,
+            "positive_hours": 1196,
+            "sensitivity_hour": 0.5986622073578596,
+            "early_case_sensitivity": 0.8,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5241302987475255,
+                0.6688195580164098
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7222101449275362,
+                0.8640269841269841
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.07422046552481332,
+            "gap_interval": {
+              "ci95": [
+                -0.1253711103377469,
+                -0.025347542129736986
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "age:under65": {
+            "patients": 1568,
+            "hours": 59668,
+            "septic_patients": 144,
+            "positive_hours": 1378,
+            "sensitivity_hour": 0.737300435413643,
+            "early_case_sensitivity": 0.9375,
+            "sensitivity_interval": {
+              "ci95": [
+                0.6803157654127482,
+                0.7954716205731118
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8947275759822091,
+                0.9736842105263158
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.06441776253097009,
+            "gap_interval": {
+              "ci95": [
+                0.021487163412330305,
+                0.10865361564093041
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:at_or_above_training_median": {
+            "patients": 1656,
+            "hours": 68166,
+            "septic_patients": 184,
+            "positive_hours": 1766,
+            "sensitivity_hour": 0.6947904869762175,
+            "early_case_sensitivity": 0.9021739130434783,
+            "sensitivity_interval": {
+              "ci95": [
+                0.6394891532610351,
+                0.747935484744661
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8539292989026874,
+                0.9422018279211937
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.021907814093544586,
+            "gap_interval": {
+              "ci95": [
+                -0.009946928906155835,
+                0.053335229894632255
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:below_training_median": {
+            "patients": 1395,
+            "hours": 50360,
+            "septic_patients": 85,
+            "positive_hours": 808,
+            "sensitivity_hour": 0.625,
+            "early_case_sensitivity": 0.8117647058823529,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5341882011444792,
+                0.7063371125268231
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7215189873417721,
+                0.8915889363907241
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.047882672882672894,
+            "gap_interval": {
+              "ci95": [
+                -0.1159273602962128,
+                0.02224939561580018
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:0": {
+            "patients": 1298,
+            "hours": 51062,
+            "septic_patients": 110,
+            "positive_hours": 1057,
+            "sensitivity_hour": 0.5771050141911069,
+            "early_case_sensitivity": 0.8090909090909091,
+            "sensitivity_interval": {
+              "ci95": [
+                0.4958350567404285,
+                0.6482399990672403
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7272727272727273,
+                0.880008547008547
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.09577765869156596,
+            "gap_interval": {
+              "ci95": [
+                -0.15345732443123652,
+                -0.038331967408508076
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:1": {
+            "patients": 1753,
+            "hours": 67464,
+            "septic_patients": 159,
+            "positive_hours": 1517,
+            "sensitivity_hour": 0.7396176664469347,
+            "early_case_sensitivity": 0.9182389937106918,
+            "sensitivity_interval": {
+              "ci95": [
+                0.6795587864005447,
+                0.7924811765333338
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8712109592861127,
+                0.958904109589041
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.06673499356426182,
+            "gap_interval": {
+              "ci95": [
+                0.027958932626393276,
+                0.10571186173884996
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:1": {
+            "patients": 796,
+            "hours": 29549,
+            "septic_patients": 81,
+            "positive_hours": 766,
+            "sensitivity_hour": 0.587467362924282,
+            "early_case_sensitivity": 0.8395061728395061,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5033696604127348,
+                0.6676861458142211
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7530794839783604,
+                0.915736200616419
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.08541530995839086,
+            "gap_interval": {
+              "ci95": [
+                -0.15925051156877645,
+                -0.013153340561956068
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:2": {
+            "patients": 858,
+            "hours": 31629,
+            "septic_patients": 33,
+            "positive_hours": 320,
+            "sensitivity_hour": 0.471875,
+            "early_case_sensitivity": 0.6666666666666666,
+            "sensitivity_interval": {
+              "ci95": [
+                0.31417176104676103,
+                0.6131250494971094
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.4782091097308489,
+                0.8286904761904761
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.2010076728826729,
+            "gap_interval": {
+              "ci95": [
+                -0.3470325131891155,
+                -0.07057988831192569
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:unknown": {
+            "patients": 1397,
+            "hours": 57348,
+            "septic_patients": 155,
+            "positive_hours": 1488,
+            "sensitivity_hour": 0.7600806451612904,
+            "early_case_sensitivity": 0.9354838709677419,
+            "sensitivity_interval": {
+              "ci95": [
+                0.7001800872717671,
+                0.8123000650331753
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8936099290780142,
+                0.9705925352597179
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.08719797227861747,
+            "gap_interval": {
+              "ci95": [
+                0.0466340253120571,
+                0.1276804548348559
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        },
+        "calibration": [
+          {
+            "bin": "0",
+            "low": 0.0,
+            "high": 0.1,
+            "hours": 116914,
+            "positive_hours": 2376,
+            "patients": 3051,
+            "observed": 0.020322630309458235,
+            "predicted": 0.01800451934685512,
+            "observed_interval": {
+              "ci95": [
+                0.017956299473248862,
+                0.022673285106357376
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": -0.0023181109626031126,
+            "gap_interval": {
+              "ci95": [
+                -0.004686385519242282,
+                -6.845954553122702e-05
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "1",
+            "low": 0.1,
+            "high": 0.2,
+            "hours": 1320,
+            "positive_hours": 159,
+            "patients": 183,
+            "observed": 0.12045454545454545,
+            "predicted": 0.1327908048260796,
+            "observed_interval": {
+              "ci95": [
+                0.08333185053380783,
+                0.16668443496801702
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.012336259371534155,
+            "gap_interval": {
+              "ci95": [
+                -0.03613216468163639,
+                0.05138654456267974
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "2",
+            "low": 0.2,
+            "high": 0.3,
+            "hours": 202,
+            "positive_hours": 25,
+            "patients": 43,
+            "observed": 0.12376237623762376,
+            "predicted": 0.23372032854627794,
+            "observed_interval": {
+              "ci95": [
+                0.06666112956810631,
+                0.24531036368608147
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.1099579523086542,
+            "gap_interval": {
+              "ci95": [
+                -0.014934819455631465,
+                0.1698105719232637
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "3",
+            "low": 0.3,
+            "high": 0.4,
+            "hours": 68,
+            "positive_hours": 9,
+            "patients": 13,
+            "observed": 0.1323529411764706,
+            "predicted": 0.3425143269294607,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                0.42857142857142855
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.21016138575299012,
+            "gap_interval": {
+              "ci95": [
+                -0.07995508684726603,
+                0.3387572613373493
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "4",
+            "low": 0.4,
+            "high": 0.5,
+            "hours": 15,
+            "positive_hours": 2,
+            "patients": 4,
+            "observed": 0.13333333333333333,
+            "predicted": 0.4293394432346768,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                1.0
+              ],
+              "valid_replicates": 983
+            },
+            "calibration_gap": 0.29600610990134346,
+            "gap_interval": {
+              "ci95": [
+                -0.574799173942954,
+                0.42848937569553847
+              ],
+              "valid_replicates": 983
+            }
+          },
+          {
+            "bin": "5",
+            "low": 0.5,
+            "high": 0.6,
+            "hours": 5,
+            "positive_hours": 1,
+            "patients": 3,
+            "observed": 0.2,
+            "predicted": 0.533322849083057,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                1.0
+              ],
+              "valid_replicates": 941
+            },
+            "calibration_gap": 0.3333228490830571,
+            "gap_interval": {
+              "ci95": [
+                -0.482054786860313,
+                0.5384724286611343
+              ],
+              "valid_replicates": 941
+            }
+          },
+          {
+            "bin": "6",
+            "low": 0.6,
+            "high": 0.7,
+            "hours": 1,
+            "positive_hours": 1,
+            "patients": 1,
+            "observed": 1.0,
+            "predicted": 0.6397422255922043,
+            "observed_interval": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "valid_replicates": 642
+            },
+            "calibration_gap": -0.3602577744077957,
+            "gap_interval": {
+              "ci95": [
+                -0.3602577744077957,
+                -0.3602577744077957
+              ],
+              "valid_replicates": 642
+            }
+          },
+          {
+            "bin": "7",
+            "low": 0.7,
+            "high": 0.8,
+            "hours": 1,
+            "positive_hours": 1,
+            "patients": 1,
+            "observed": 1.0,
+            "predicted": 0.7357285634051807,
+            "observed_interval": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "valid_replicates": 642
+            },
+            "calibration_gap": -0.26427143659481933,
+            "gap_interval": {
+              "ci95": [
+                -0.26427143659481933,
+                -0.26427143659481933
+              ],
+              "valid_replicates": 642
+            }
+          },
+          {
+            "bin": "8",
+            "low": 0.8,
+            "high": 0.9,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "9",
+            "low": 0.9,
+            "high": 1.0,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "threshold_region",
+            "low": null,
+            "high": null,
+            "hours": 78899,
+            "positive_hours": 1329,
+            "patients": 2991,
+            "observed": 0.01684431995335809,
+            "predicted": 0.017028154071803712,
+            "observed_interval": {
+              "ci95": [
+                0.014453655142431921,
+                0.01938521665254842
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.0001838341184456228,
+            "gap_interval": {
+              "ci95": [
+                -0.002372870879115139,
+                0.0024720040427198713
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        ]
+      },
+      "B_transfer": {
+        "utility": 0.0712591593340896,
+        "utility_interval": {
+          "ci95": [
+            0.03615243716855674,
+            0.1060774454384374
+          ],
+          "valid_replicates": 1000
+        },
+        "subgroups": {
+          "age:65plus": {
+            "patients": 8904,
+            "hours": 347370,
+            "septic_patients": 515,
+            "positive_hours": 4874,
+            "sensitivity_hour": 0.5262617972917522,
+            "early_case_sensitivity": 0.7262135922330097,
+            "sensitivity_interval": {
+              "ci95": [
+                0.48950685490397067,
+                0.5622281976996543
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.685181539807524,
+                0.7649339181952831
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.021326328867802613,
+            "gap_interval": {
+              "ci95": [
+                -0.047124363262912194,
+                0.004631317542654549
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "age:under65": {
+            "patients": 11096,
+            "hours": 414625,
+            "septic_patients": 627,
+            "positive_hours": 5906,
+            "sensitivity_hour": 0.5651879444632577,
+            "early_case_sensitivity": 0.79585326953748,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5321330065565503,
+                0.5951260892268224
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7632693227384763,
+                0.8271669653524493
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.01759981830370294,
+            "gap_interval": {
+              "ci95": [
+                -0.003691800066287512,
+                0.03889867867866854
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:at_or_above_training_median": {
+            "patients": 8001,
+            "hours": 330132,
+            "septic_patients": 780,
+            "positive_hours": 7424,
+            "sensitivity_hour": 0.5583243534482759,
+            "early_case_sensitivity": 0.7897435897435897,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5309580504781831,
+                0.5866954279995102
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7604156208165997,
+                0.817841491942471
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.010736227288721145,
+            "gap_interval": {
+              "ci95": [
+                -0.005065918633128643,
+                0.026771314211962098
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:below_training_median": {
+            "patients": 11999,
+            "hours": 431863,
+            "septic_patients": 362,
+            "positive_hours": 3356,
+            "sensitivity_hour": 0.5238379022646007,
+            "early_case_sensitivity": 0.7099447513812155,
+            "sensitivity_interval": {
+              "ci95": [
+                0.4828047318111243,
+                0.5681453073354213
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.6638386830658467,
+                0.7576530612244898
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.02375022389495407,
+            "gap_interval": {
+              "ci95": [
+                -0.0601716311539423,
+                0.011483456598361533
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:0": {
+            "patients": 9268,
+            "hours": 350416,
+            "septic_patients": 495,
+            "positive_hours": 4664,
+            "sensitivity_hour": 0.49678387650085765,
+            "early_case_sensitivity": 0.7111111111111111,
+            "sensitivity_interval": {
+              "ci95": [
+                0.46103298110957147,
+                0.5319144761989993
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.670230160405689,
+                0.7515138804741265
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.05080424965869712,
+            "gap_interval": {
+              "ci95": [
+                -0.07811487243342778,
+                -0.022068060874225904
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:1": {
+            "patients": 10732,
+            "hours": 411579,
+            "septic_patients": 647,
+            "positive_hours": 6116,
+            "sensitivity_hour": 0.5863309352517986,
+            "early_case_sensitivity": 0.8052550231839258,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5542857480391545,
+                0.6170976245007798
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7741922922319364,
+                0.8354673252279635
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.03874280909224381,
+            "gap_interval": {
+              "ci95": [
+                0.016676125919492246,
+                0.05903803789081637
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:1": {
+            "patients": 6923,
+            "hours": 262007,
+            "septic_patients": 390,
+            "positive_hours": 3654,
+            "sensitivity_hour": 0.6327312534209086,
+            "early_case_sensitivity": 0.823076923076923,
+            "sensitivity_interval": {
+              "ci95": [
+                0.594856704950143,
+                0.6687670854058159
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7864496527777778,
+                0.8613346534653464
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.08514312726135387,
+            "gap_interval": {
+              "ci95": [
+                0.05044689617966362,
+                0.11530872267206108
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:2": {
+            "patients": 6982,
+            "hours": 274193,
+            "septic_patients": 428,
+            "positive_hours": 4058,
+            "sensitivity_hour": 0.46796451453918186,
+            "early_case_sensitivity": 0.735981308411215,
+            "sensitivity_interval": {
+              "ci95": [
+                0.4290090867821833,
+                0.5075589792257097
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.6919390703109785,
+                0.7780548358023996
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.0796236116203729,
+            "gap_interval": {
+              "ci95": [
+                -0.11071960728621336,
+                -0.04858657660418084
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:unknown": {
+            "patients": 6095,
+            "hours": 225795,
+            "septic_patients": 324,
+            "positive_hours": 3068,
+            "sensitivity_hour": 0.5514993481095176,
+            "early_case_sensitivity": 0.7314814814814815,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5046323438840775,
+                0.595429801230646
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.6854456286316754,
+                0.7774263094649042
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.003911221949962851,
+            "gap_interval": {
+              "ci95": [
+                -0.03524024484900751,
+                0.040931321976034614
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        },
+        "calibration": [
+          {
+            "bin": "0",
+            "low": 0.0,
+            "high": 0.1,
+            "hours": 756305,
+            "positive_hours": 10150,
+            "patients": 20000,
+            "observed": 0.013420511566100978,
+            "predicted": 0.014766451171235397,
+            "observed_interval": {
+              "ci95": [
+                0.012684483064835534,
+                0.01421595547778461
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.0013459396051344196,
+            "gap_interval": {
+              "ci95": [
+                0.0005160113133213867,
+                0.0020642454805606903
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "1",
+            "low": 0.1,
+            "high": 0.2,
+            "hours": 4337,
+            "positive_hours": 473,
+            "patients": 415,
+            "observed": 0.10906156329259857,
+            "predicted": 0.13555028760277377,
+            "observed_interval": {
+              "ci95": [
+                0.0857737964556625,
+                0.13611985543656074
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.026488724310175196,
+            "gap_interval": {
+              "ci95": [
+                -0.001171112667200183,
+                0.051134923883049056
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "2",
+            "low": 0.2,
+            "high": 0.3,
+            "hours": 1000,
+            "positive_hours": 87,
+            "patients": 88,
+            "observed": 0.087,
+            "predicted": 0.24110023447252013,
+            "observed_interval": {
+              "ci95": [
+                0.053904428809031145,
+                0.1314071343473446
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.15410023447252014,
+            "gap_interval": {
+              "ci95": [
+                0.10996541737696884,
+                0.1888154503338687
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "3",
+            "low": 0.3,
+            "high": 0.4,
+            "hours": 284,
+            "positive_hours": 47,
+            "patients": 39,
+            "observed": 0.16549295774647887,
+            "predicted": 0.3364182797415723,
+            "observed_interval": {
+              "ci95": [
+                0.09173712298375009,
+                0.27604834012813045
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.17092532199509342,
+            "gap_interval": {
+              "ci95": [
+                0.056814078479405526,
+                0.24466584431753358
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "4",
+            "low": 0.4,
+            "high": 0.5,
+            "hours": 58,
+            "positive_hours": 18,
+            "patients": 14,
+            "observed": 0.3103448275862069,
+            "predicted": 0.4400686314382298,
+            "observed_interval": {
+              "ci95": [
+                0.17235876742479825,
+                0.5
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.12972380385202287,
+            "gap_interval": {
+              "ci95": [
+                -0.05928368723890694,
+                0.2724918373950462
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "5",
+            "low": 0.5,
+            "high": 0.6,
+            "hours": 7,
+            "positive_hours": 4,
+            "patients": 5,
+            "observed": 0.5714285714285714,
+            "predicted": 0.5401558585997575,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                1.0
+              ],
+              "valid_replicates": 996
+            },
+            "calibration_gap": -0.03127271282881398,
+            "gap_interval": {
+              "ci95": [
+                -0.44530168950240917,
+                0.5420467454152684
+              ],
+              "valid_replicates": 996
+            }
+          },
+          {
+            "bin": "6",
+            "low": 0.6,
+            "high": 0.7,
+            "hours": 4,
+            "positive_hours": 1,
+            "patients": 3,
+            "observed": 0.25,
+            "predicted": 0.6422645379997751,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                1.0
+              ],
+              "valid_replicates": 954
+            },
+            "calibration_gap": 0.3922645379997751,
+            "gap_interval": {
+              "ci95": [
+                -0.3127774922717693,
+                0.6347862905618996
+              ],
+              "valid_replicates": 954
+            }
+          },
+          {
+            "bin": "7",
+            "low": 0.7,
+            "high": 0.8,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "8",
+            "low": 0.8,
+            "high": 0.9,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "9",
+            "low": 0.9,
+            "high": 1.0,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "threshold_region",
+            "low": null,
+            "high": null,
+            "hours": 481534,
+            "positive_hours": 6398,
+            "patients": 19083,
+            "observed": 0.013286704573301158,
+            "predicted": 0.01587100501492135,
+            "observed_interval": {
+              "ci95": [
+                0.012446019981520038,
+                0.014178720721287837
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.0025843004416201895,
+            "gap_interval": {
+              "ci95": [
+                0.0017010090501952619,
+                0.003421892401584258
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        ]
+      },
+      "transfer_gap_B_minus_A": {
+        "point": -0.16400601149711894,
+        "ci95": [
+          -0.23474604526389706,
+          -0.08519797622189987
+        ],
+        "valid_replicates": 1000
+      },
+      "pooled_random": {
+        "patients": 6052,
+        "hours": 232816,
+        "septic_patients": 441,
+        "positive_hours": 4185,
+        "auroc": 0.7373391819315036,
+        "sensitivity_hour": 0.6556750298685783,
+        "ppv": 0.03883934890304317,
+        "fpr_hour": 0.29701134141914265,
+        "alert_hours_per_100": 30.345852518727234,
+        "nonseptic_patients_alerted_fraction": 0.7146676171805383,
+        "early_case_sensitivity": 0.873015873015873,
+        "median_warning_hours": 12,
+        "normalized_utility": 0.1945507127925435,
+        "abstention_fraction": 0.0,
+        "ece_10_bins": 0.0018008424331688565,
+        "brier": 0.017241218966277526,
+        "calibration_bins": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "n": 231034,
+            "observed": 0.016936901062181323,
+            "predicted": 0.015345435592372588
+          },
+          {
+            "low": 0.1,
+            "high": 0.2,
+            "n": 1469,
+            "observed": 0.14703880190605853,
+            "predicted": 0.13263907933781216
+          },
+          {
+            "low": 0.2,
+            "high": 0.3,
+            "n": 233,
+            "observed": 0.16738197424892703,
+            "predicted": 0.2383255718539657
+          },
+          {
+            "low": 0.3,
+            "high": 0.4,
+            "n": 60,
+            "observed": 0.16666666666666666,
+            "predicted": 0.3343336534488336
+          },
+          {
+            "low": 0.4,
+            "high": 0.5,
+            "n": 16,
+            "observed": 0.25,
+            "predicted": 0.44067005179315405
+          },
+          {
+            "low": 0.5,
+            "high": 0.6,
+            "n": 2,
+            "observed": 0.5,
+            "predicted": 0.5421124498830712
+          },
+          {
+            "low": 0.6,
+            "high": 0.7,
+            "n": 2,
+            "observed": 1.0,
+            "predicted": 0.6478585306327445
+          },
+          {
+            "low": 0.7,
+            "high": 0.8,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          }
+        ],
+        "subgroups": {
+          "age:65plus": {
+            "patients": 2808,
+            "hours": 110879,
+            "septic_patients": 213,
+            "positive_hours": 2010,
+            "auroc": 0.7238002274768219,
+            "sensitivity_hour": 0.617412935323383,
+            "ppv": 0.03792903206088206,
+            "fpr_hour": 0.2891364851335091,
+            "alert_hours_per_100": 29.508743765726603,
+            "nonseptic_patients_alerted_fraction": 0.7179190751445087,
+            "early_case_sensitivity": 0.8544600938967136,
+            "median_warning_hours": 11.5,
+            "normalized_utility": 0.17566723870230025,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.002153607097988658,
+            "brier": 0.017332968926298365,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 110147,
+                "observed": 0.016995469690504507,
+                "predicted": 0.015164325001571454
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 639,
+                "observed": 0.17996870109546165,
+                "predicted": 0.13177424992580322
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 73,
+                "observed": 0.1917808219178082,
+                "predicted": 0.2354510730649144
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 10,
+                "observed": 0.5,
+                "predicted": 0.3381852307794817
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 7,
+                "observed": 0.2857142857142857,
+                "predicted": 0.4354782506718969
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 2,
+                "observed": 0.5,
+                "predicted": 0.5421124498830712
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 1,
+                "observed": 1.0,
+                "predicted": 0.6401956118496264
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "age:under65": {
+            "patients": 3244,
+            "hours": 121937,
+            "septic_patients": 228,
+            "positive_hours": 2175,
+            "auroc": 0.7503555845530417,
+            "sensitivity_hour": 0.6910344827586207,
+            "ppv": 0.039624581476892254,
+            "fpr_hour": 0.30416993704179957,
+            "alert_hours_per_100": 31.107047081689725,
+            "nonseptic_patients_alerted_fraction": 0.7118700265251989,
+            "early_case_sensitivity": 0.8903508771929824,
+            "median_warning_hours": 12,
+            "normalized_utility": 0.21204038691512647,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0016647740191777915,
+            "brier": 0.017157789459096347,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 120887,
+                "observed": 0.016883535864071406,
+                "predicted": 0.015510455720632635
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 830,
+                "observed": 0.1216867469879518,
+                "predicted": 0.13330489378874436
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 160,
+                "observed": 0.15625,
+                "predicted": 0.23963706192647033
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 50,
+                "observed": 0.1,
+                "predicted": 0.333563337982704
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 9,
+                "observed": 0.2222222222222222,
+                "predicted": 0.4447081193319096
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 1,
+                "observed": 1.0,
+                "predicted": 0.6555214494158625
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "completeness:at_or_above_training_median": {
+            "patients": 3092,
+            "hours": 127362,
+            "septic_patients": 312,
+            "positive_hours": 2971,
+            "auroc": 0.7362896427219736,
+            "sensitivity_hour": 0.706496129249411,
+            "ppv": 0.045976256187847724,
+            "fpr_hour": 0.3501459108777966,
+            "alert_hours_per_100": 35.84585669194893,
+            "nonseptic_patients_alerted_fraction": 0.7931654676258992,
+            "early_case_sensitivity": 0.9134615384615384,
+            "median_warning_hours": 12,
+            "normalized_utility": 0.292411043687986,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.00518462635305538,
+            "brier": 0.022253556517569457,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 125848,
+                "observed": 0.021843811582226178,
+                "predicted": 0.01693109954192351
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 1234,
+                "observed": 0.14181523500810372,
+                "predicted": 0.13207680626358317
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 204,
+                "observed": 0.15196078431372548,
+                "predicted": 0.23833768011681042
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 58,
+                "observed": 0.1724137931034483,
+                "predicted": 0.33372707309456573
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 15,
+                "observed": 0.26666666666666666,
+                "predicted": 0.4430943483617733
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 2,
+                "observed": 0.5,
+                "predicted": 0.5421124498830712
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 1,
+                "observed": 1.0,
+                "predicted": 0.6555214494158625
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "completeness:below_training_median": {
+            "patients": 2960,
+            "hours": 105454,
+            "septic_patients": 129,
+            "positive_hours": 1214,
+            "auroc": 0.7095909981843952,
+            "sensitivity_hour": 0.5313014827018122,
+            "ppv": 0.025804128660585693,
+            "fpr_hour": 0.23360514198004606,
+            "alert_hours_per_100": 23.70322605116923,
+            "nonseptic_patients_alerted_fraction": 0.6375838926174496,
+            "early_case_sensitivity": 0.7751937984496124,
+            "median_warning_hours": 11.0,
+            "normalized_utility": -0.04928244107235546,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0024870304619924195,
+            "brier": 0.01118757154458045,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 105186,
+                "observed": 0.01106611145969996,
+                "predicted": 0.013448294939404658
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 235,
+                "observed": 0.17446808510638298,
+                "predicted": 0.1355916111403594
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 29,
+                "observed": 0.27586206896551724,
+                "predicted": 0.23824039648774745
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 2,
+                "observed": 0.0,
+                "predicted": 0.35192448372260254
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 1,
+                "observed": 0.0,
+                "predicted": 0.40430560326386583
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 1,
+                "observed": 1.0,
+                "predicted": 0.6401956118496264
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "sex:0": {
+            "patients": 2744,
+            "hours": 106622,
+            "septic_patients": 191,
+            "positive_hours": 1804,
+            "auroc": 0.7273163436832903,
+            "sensitivity_hour": 0.6103104212860311,
+            "ppv": 0.03731950376245678,
+            "fpr_hour": 0.27095537026083305,
+            "alert_hours_per_100": 27.669711691770928,
+            "nonseptic_patients_alerted_fraction": 0.6670583627105366,
+            "early_case_sensitivity": 0.8795811518324608,
+            "median_warning_hours": 11.0,
+            "normalized_utility": 0.16235341394805414,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0015649875835414568,
+            "brier": 0.016238086933614185,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 105967,
+                "observed": 0.015816244679947532,
+                "predicted": 0.014578944087709749
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 582,
+                "observed": 0.1872852233676976,
+                "predicted": 0.13122682629111543
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 65,
+                "observed": 0.24615384615384617,
+                "predicted": 0.2353259366463229
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 4,
+                "observed": 0.5,
+                "predicted": 0.34355256652799737
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 3,
+                "observed": 0.0,
+                "predicted": 0.4582508589747825
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 1,
+                "observed": 1.0,
+                "predicted": 0.5812692526761871
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "sex:1": {
+            "patients": 3308,
+            "hours": 126194,
+            "septic_patients": 250,
+            "positive_hours": 2381,
+            "auroc": 0.7454800817966825,
+            "sensitivity_hour": 0.6900461990760185,
+            "ppv": 0.039929036648196754,
+            "fpr_hour": 0.31906988765315436,
+            "alert_hours_per_100": 32.60693852322614,
+            "nonseptic_patients_alerted_fraction": 0.7544146500981034,
+            "early_case_sensitivity": 0.868,
+            "median_warning_hours": 12,
+            "normalized_utility": 0.2188634482758657,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0022096540586582503,
+            "brier": 0.018088770700802385,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 125067,
+                "observed": 0.017886412882694876,
+                "predicted": 0.015994869937760316
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 887,
+                "observed": 0.12063134160090191,
+                "predicted": 0.13356572113395365
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 168,
+                "observed": 0.13690476190476192,
+                "predicted": 0.23948614499977985
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 56,
+                "observed": 0.14285714285714285,
+                "predicted": 0.3336751596574648
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 13,
+                "observed": 0.3076923076923077,
+                "predicted": 0.4366129424435475
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 1,
+                "observed": 0.0,
+                "predicted": 0.5029556470899552
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 2,
+                "observed": 1.0,
+                "predicted": 0.6478585306327445
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "unit:1": {
+            "patients": 1850,
+            "hours": 68750,
+            "septic_patients": 142,
+            "positive_hours": 1337,
+            "auroc": 0.7086943917887861,
+            "sensitivity_hour": 0.6379955123410621,
+            "ppv": 0.03588104151768813,
+            "fpr_hour": 0.33999376974767476,
+            "alert_hours_per_100": 34.57890909090909,
+            "nonseptic_patients_alerted_fraction": 0.788056206088993,
+            "early_case_sensitivity": 0.8802816901408451,
+            "median_warning_hours": 11,
+            "normalized_utility": 0.14613272768113583,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0022971513591483065,
+            "brier": 0.018561317794138464,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 68388,
+                "observed": 0.018175703339767212,
+                "predicted": 0.016524235252961823
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 318,
+                "observed": 0.2358490566037736,
+                "predicted": 0.13310127276973724
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 33,
+                "observed": 0.45454545454545453,
+                "predicted": 0.23464075237409704
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 5,
+                "observed": 0.8,
+                "predicted": 0.3307293642365622
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 5,
+                "observed": 0.0,
+                "predicted": 0.44171943284272486
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 1,
+                "observed": 0.0,
+                "predicted": 0.5029556470899552
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "unit:2": {
+            "patients": 1886,
+            "hours": 72368,
+            "septic_patients": 105,
+            "positive_hours": 987,
+            "auroc": 0.7135549580985475,
+            "sensitivity_hour": 0.5207700101317123,
+            "ppv": 0.04281906031322892,
+            "fpr_hour": 0.1609672041579692,
+            "alert_hours_per_100": 16.587441963298694,
+            "nonseptic_patients_alerted_fraction": 0.5901179112857945,
+            "early_case_sensitivity": 0.7714285714285715,
+            "median_warning_hours": 12,
+            "normalized_utility": 0.19365587098493786,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.00199670976375875,
+            "brier": 0.013192066917774758,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 72125,
+                "observed": 0.013088388214904679,
+                "predicted": 0.011281126768756845
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 196,
+                "observed": 0.17857142857142858,
+                "predicted": 0.12938997676154662
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 45,
+                "observed": 0.15555555555555556,
+                "predicted": 0.23792722966001578
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 1,
+                "observed": 0.0,
+                "predicted": 0.38413974351935387
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 1,
+                "observed": 1.0,
+                "predicted": 0.5812692526761871
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "unit:unknown": {
+            "patients": 2316,
+            "hours": 91698,
+            "septic_patients": 194,
+            "positive_hours": 1861,
+            "auroc": 0.7570920746384683,
+            "sensitivity_hour": 0.739924771628157,
+            "ppv": 0.03948613540561466,
+            "fpr_hour": 0.372853056090475,
+            "alert_hours_per_100": 38.03027328840324,
+            "nonseptic_patients_alerted_fraction": 0.7601319509896324,
+            "early_case_sensitivity": 0.9226804123711341,
+            "median_warning_hours": 12,
+            "normalized_utility": 0.22895551629436775,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0019542639611933353,
+            "brier": 0.019447071231655268,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 90521,
+                "observed": 0.019067398725157697,
+                "predicted": 0.017693205973995728
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 955,
+                "observed": 0.11099476439790576,
+                "predicted": 0.13315200770806965
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 155,
+                "observed": 0.10967741935483871,
+                "predicted": 0.23922572954147153
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 54,
+                "observed": 0.1111111111111111,
+                "predicted": 0.3337450489301454
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 11,
+                "observed": 0.36363636363636365,
+                "predicted": 0.4401930604069855
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 2,
+                "observed": 1.0,
+                "predicted": 0.6478585306327445
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          }
+        },
+        "bootstrap": {
+          "replicates": 1000,
+          "valid_utility_replicates": 1000,
+          "utility_delta_vs_sirs_ci95": [
+            0.11212023066593232,
+            0.19246442432083016
+          ],
+          "sensitivity_delta_vs_sirs_ci95": [
+            0.09942109237352127,
+            0.17938483212021603
+          ],
+          "method": "paired patient percentile bootstrap; fixed model"
+        }
+      },
+      "threshold": 0.017874938604504304
+    },
+    "42": {
+      "A_test": {
+        "utility": 0.22941997260519478,
+        "utility_interval": {
+          "ci95": [
+            0.1638762544638402,
+            0.28477412744882014
+          ],
+          "valid_replicates": 1000
+        },
+        "subgroups": {
+          "age:65plus": {
+            "patients": 1551,
+            "hours": 62031,
+            "septic_patients": 138,
+            "positive_hours": 1302,
+            "sensitivity_hour": 0.6904761904761905,
+            "early_case_sensitivity": 0.9057971014492754,
+            "sensitivity_interval": {
+              "ci95": [
+                0.6285072388934125,
+                0.7485578141911327
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8545321831453218,
+                0.9492844854551141
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.01795472287275568,
+            "gap_interval": {
+              "ci95": [
+                -0.02583431740846446,
+                0.06013347682724698
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "age:under65": {
+            "patients": 1500,
+            "hours": 55587,
+            "septic_patients": 131,
+            "positive_hours": 1260,
+            "sensitivity_hour": 0.653968253968254,
+            "early_case_sensitivity": 0.8854961832061069,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5908528322146723,
+                0.720038879460531
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8304973966987925,
+                0.9389362761367408
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.01855321363518081,
+            "gap_interval": {
+              "ci95": [
+                -0.05982171785006045,
+                0.02584034859698915
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:at_or_above_training_median": {
+            "patients": 1555,
+            "hours": 62609,
+            "septic_patients": 185,
+            "positive_hours": 1774,
+            "sensitivity_hour": 0.6972942502818489,
+            "early_case_sensitivity": 0.9243243243243243,
+            "sensitivity_interval": {
+              "ci95": [
+                0.6453502630062639,
+                0.7508553349015413
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.885571390037763,
+                0.9606796497395016
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.024772782678414096,
+            "gap_interval": {
+              "ci95": [
+                -0.006441380691423385,
+                0.0566928980206584
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:below_training_median": {
+            "patients": 1496,
+            "hours": 55009,
+            "septic_patients": 84,
+            "positive_hours": 788,
+            "sensitivity_hour": 0.616751269035533,
+            "early_case_sensitivity": 0.8333333333333334,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5260890052356021,
+                0.7018289463414187
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.744178956324447,
+                0.9102564102564102
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.055770198567901774,
+            "gap_interval": {
+              "ci95": [
+                -0.12908852633400061,
+                0.015139097603223094
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:0": {
+            "patients": 1291,
+            "hours": 50776,
+            "septic_patients": 121,
+            "positive_hours": 1157,
+            "sensitivity_hour": 0.6283491789109766,
+            "early_case_sensitivity": 0.859504132231405,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5575178660235579,
+                0.6957933653077538
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7952707499677295,
+                0.9206625258799171
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.04417228869245815,
+            "gap_interval": {
+              "ci95": [
+                -0.09417465117140691,
+                0.0029603054564943726
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:1": {
+            "patients": 1760,
+            "hours": 66842,
+            "septic_patients": 148,
+            "positive_hours": 1405,
+            "sensitivity_hour": 0.7088967971530249,
+            "early_case_sensitivity": 0.9256756756756757,
+            "sensitivity_interval": {
+              "ci95": [
+                0.6504674912614951,
+                0.7667399496551827
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8783740471240471,
+                0.9662218846363142
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.03637532954959011,
+            "gap_interval": {
+              "ci95": [
+                -0.0023506453666842114,
+                0.07656508212301545
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:1": {
+            "patients": 810,
+            "hours": 30919,
+            "septic_patients": 83,
+            "positive_hours": 790,
+            "sensitivity_hour": 0.620253164556962,
+            "early_case_sensitivity": 0.8674698795180723,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5311053859168638,
+                0.7032359439838581
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7954399766899767,
+                0.9359177215189873
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.052268303046472786,
+            "gap_interval": {
+              "ci95": [
+                -0.12619858933162315,
+                0.014524351756994298
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:2": {
+            "patients": 823,
+            "hours": 30346,
+            "septic_patients": 39,
+            "positive_hours": 375,
+            "sensitivity_hour": 0.5146666666666667,
+            "early_case_sensitivity": 0.8461538461538461,
+            "sensitivity_interval": {
+              "ci95": [
+                0.38294684206993757,
+                0.6548343524073219
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7297297297297297,
+                0.9545454545454546
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.15785480093676807,
+            "gap_interval": {
+              "ci95": [
+                -0.2783527216579441,
+                -0.02759229691283341
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:unknown": {
+            "patients": 1418,
+            "hours": 56353,
+            "septic_patients": 147,
+            "positive_hours": 1397,
+            "sensitivity_hour": 0.7444523979957051,
+            "early_case_sensitivity": 0.9251700680272109,
+            "sensitivity_interval": {
+              "ci95": [
+                0.6863330958560209,
+                0.8018908171807586
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8771862348178138,
+                0.9623093435769969
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.07193093039227028,
+            "gap_interval": {
+              "ci95": [
+                0.031676334870175245,
+                0.11498151828078
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        },
+        "calibration": [
+          {
+            "bin": "0",
+            "low": 0.0,
+            "high": 0.1,
+            "hours": 115952,
+            "positive_hours": 2329,
+            "patients": 3051,
+            "observed": 0.020085897612805298,
+            "predicted": 0.01677697111109408,
+            "observed_interval": {
+              "ci95": [
+                0.017676925610821136,
+                0.022342890184243624
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": -0.0033089265017112175,
+            "gap_interval": {
+              "ci95": [
+                -0.005554448799449116,
+                -0.000902179961631309
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "1",
+            "low": 0.1,
+            "high": 0.2,
+            "hours": 1204,
+            "positive_hours": 164,
+            "patients": 119,
+            "observed": 0.1362126245847176,
+            "predicted": 0.13735586564701788,
+            "observed_interval": {
+              "ci95": [
+                0.10326615955448021,
+                0.18324671155043584
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.0011432410623002714,
+            "gap_interval": {
+              "ci95": [
+                -0.04821894475796749,
+                0.03574086511506765
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "2",
+            "low": 0.2,
+            "high": 0.3,
+            "hours": 313,
+            "positive_hours": 54,
+            "patients": 31,
+            "observed": 0.17252396166134185,
+            "predicted": 0.2381353660357434,
+            "observed_interval": {
+              "ci95": [
+                0.10262726488352028,
+                0.2790191387559808
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.06561140437440155,
+            "gap_interval": {
+              "ci95": [
+                -0.043622157866080306,
+                0.13778963628735066
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "3",
+            "low": 0.3,
+            "high": 0.4,
+            "hours": 85,
+            "positive_hours": 7,
+            "patients": 11,
+            "observed": 0.08235294117647059,
+            "predicted": 0.3427174085940034,
+            "observed_interval": {
+              "ci95": [
+                0.01922169811320755,
+                0.3125
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.26036446741753283,
+            "gap_interval": {
+              "ci95": [
+                0.02233899862241959,
+                0.32720172867282254
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "4",
+            "low": 0.4,
+            "high": 0.5,
+            "hours": 42,
+            "positive_hours": 6,
+            "patients": 4,
+            "observed": 0.14285714285714285,
+            "predicted": 0.45255389671807256,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                1.0
+              ],
+              "valid_replicates": 979
+            },
+            "calibration_gap": 0.3096967538609297,
+            "gap_interval": {
+              "ci95": [
+                -0.5602296487802304,
+                0.45356283621812465
+              ],
+              "valid_replicates": 979
+            }
+          },
+          {
+            "bin": "5",
+            "low": 0.5,
+            "high": 0.6,
+            "hours": 19,
+            "positive_hours": 2,
+            "patients": 3,
+            "observed": 0.10526315789473684,
+            "predicted": 0.5495975307774705,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                1.0
+              ],
+              "valid_replicates": 953
+            },
+            "calibration_gap": 0.44433437288273364,
+            "gap_interval": {
+              "ci95": [
+                -0.48545602083205597,
+                0.550547851037831
+              ],
+              "valid_replicates": 953
+            }
+          },
+          {
+            "bin": "6",
+            "low": 0.6,
+            "high": 0.7,
+            "hours": 3,
+            "positive_hours": 0,
+            "patients": 1,
+            "observed": 0.0,
+            "predicted": 0.62837481530394,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "valid_replicates": 627
+            },
+            "calibration_gap": 0.62837481530394,
+            "gap_interval": {
+              "ci95": [
+                0.62837481530394,
+                0.62837481530394
+              ],
+              "valid_replicates": 627
+            }
+          },
+          {
+            "bin": "7",
+            "low": 0.7,
+            "high": 0.8,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "8",
+            "low": 0.8,
+            "high": 0.9,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "9",
+            "low": 0.9,
+            "high": 1.0,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "threshold_region",
+            "low": null,
+            "high": null,
+            "hours": 77749,
+            "positive_hours": 1373,
+            "patients": 3017,
+            "observed": 0.017659391117570644,
+            "predicted": 0.01612112848593083,
+            "observed_interval": {
+              "ci95": [
+                0.0150895118258809,
+                0.020036484380659605
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": -0.0015382626316398154,
+            "gap_interval": {
+              "ci95": [
+                -0.003911031391375436,
+                0.0009848082356215555
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        ]
+      },
+      "B_transfer": {
+        "utility": 0.06076861759205325,
+        "utility_interval": {
+          "ci95": [
+            0.024060544912086198,
+            0.09511129103510997
+          ],
+          "valid_replicates": 1000
+        },
+        "subgroups": {
+          "age:65plus": {
+            "patients": 8904,
+            "hours": 347370,
+            "septic_patients": 515,
+            "positive_hours": 4874,
+            "sensitivity_hour": 0.5997127615921215,
+            "early_case_sensitivity": 0.8174757281553398,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5649312535290797,
+                0.632213115371856
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7831071415637562,
+                0.8486066544632281
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.04665153710232561,
+            "gap_interval": {
+              "ci95": [
+                0.01885222743130268,
+                0.07030809532816186
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "age:under65": {
+            "patients": 11096,
+            "hours": 414625,
+            "septic_patients": 627,
+            "positive_hours": 5906,
+            "sensitivity_hour": 0.5145614629190653,
+            "early_case_sensitivity": 0.7256778309409888,
+            "sensitivity_interval": {
+              "ci95": [
+                0.4853646951151691,
+                0.5466247281034047
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.694041248606466,
+                0.7596914341689947
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.03849976157073054,
+            "gap_interval": {
+              "ci95": [
+                -0.058196991337734004,
+                -0.015006464267533907
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:at_or_above_training_median": {
+            "patients": 7613,
+            "hours": 313196,
+            "septic_patients": 755,
+            "positive_hours": 7193,
+            "sensitivity_hour": 0.5655498401223412,
+            "early_case_sensitivity": 0.7867549668874172,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5385596748011067,
+                0.5930109484007565
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7582551898444131,
+                0.81507077018362
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.01248861563254533,
+            "gap_interval": {
+              "ci95": [
+                -0.0029040440817078624,
+                0.02858491076517689
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:below_training_median": {
+            "patients": 12387,
+            "hours": 448799,
+            "septic_patients": 387,
+            "positive_hours": 3587,
+            "sensitivity_hour": 0.5280178422079732,
+            "early_case_sensitivity": 0.7286821705426356,
+            "sensitivity_interval": {
+              "ci95": [
+                0.48749237741989837,
+                0.5691184735142681
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.6827774368863955,
+                0.771089467358485
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.02504338228182268,
+            "gap_interval": {
+              "ci95": [
+                -0.05767142456758712,
+                0.005786475849987199
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:0": {
+            "patients": 9268,
+            "hours": 350416,
+            "septic_patients": 495,
+            "positive_hours": 4664,
+            "sensitivity_hour": 0.5300171526586621,
+            "early_case_sensitivity": 0.7515151515151515,
+            "sensitivity_interval": {
+              "ci95": [
+                0.4954907691961666,
+                0.5653617244869115
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7154811715481172,
+                0.7874253330938465
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.023044071831133772,
+            "gap_interval": {
+              "ci95": [
+                -0.05069736836192406,
+                0.0032899625898593103
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:1": {
+            "patients": 10732,
+            "hours": 411579,
+            "septic_patients": 647,
+            "positive_hours": 6116,
+            "sensitivity_hour": 0.5706344015696534,
+            "early_case_sensitivity": 0.7789799072642968,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5412079113238306,
+                0.6016250400021855
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7484467700593284,
+                0.8113355414916898
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.017573177079857505,
+            "gap_interval": {
+              "ci95": [
+                -0.002556071353097067,
+                0.03839554371246829
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:1": {
+            "patients": 6923,
+            "hours": 262007,
+            "septic_patients": 390,
+            "positive_hours": 3654,
+            "sensitivity_hour": 0.6685823754789272,
+            "early_case_sensitivity": 0.8743589743589744,
+            "sensitivity_interval": {
+              "ci95": [
+                0.6324004806659135,
+                0.7054861291705616
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8398987729280432,
+                0.908147752306585
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.1155211509891313,
+            "gap_interval": {
+              "ci95": [
+                0.08463812447431744,
+                0.14409299904816686
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:2": {
+            "patients": 6982,
+            "hours": 274193,
+            "septic_patients": 428,
+            "positive_hours": 4058,
+            "sensitivity_hour": 0.4159684573681617,
+            "early_case_sensitivity": 0.6448598130841121,
+            "sensitivity_interval": {
+              "ci95": [
+                0.37990966388568087,
+                0.4545851569058962
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.5977517482517483,
+                0.6883901688879297
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.1370927671216342,
+            "gap_interval": {
+              "ci95": [
+                -0.16807397409865824,
+                -0.10659972791670838
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:unknown": {
+            "patients": 6095,
+            "hours": 225795,
+            "septic_patients": 324,
+            "positive_hours": 3068,
+            "sensitivity_hour": 0.5968057366362451,
+            "early_case_sensitivity": 0.7993827160493827,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5537732981711418,
+                0.6392600152861433
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7568490548361577,
+                0.8434531743076109
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.043744512146449255,
+            "gap_interval": {
+              "ci95": [
+                0.005306874913610416,
+                0.08230921238470462
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        },
+        "calibration": [
+          {
+            "bin": "0",
+            "low": 0.0,
+            "high": 0.1,
+            "hours": 755258,
+            "positive_hours": 9985,
+            "patients": 20000,
+            "observed": 0.013220647778639882,
+            "predicted": 0.013653183398170192,
+            "observed_interval": {
+              "ci95": [
+                0.012462905128317032,
+                0.014011657903672993
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.00043253561953030976,
+            "gap_interval": {
+              "ci95": [
+                -0.0003680734785944264,
+                0.0011945852801454426
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "1",
+            "low": 0.1,
+            "high": 0.2,
+            "hours": 4813,
+            "positive_hours": 533,
+            "patients": 397,
+            "observed": 0.11074174111780594,
+            "predicted": 0.13563052767704567,
+            "observed_interval": {
+              "ci95": [
+                0.08956751827903647,
+                0.13511102314226192
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.02488878655923973,
+            "gap_interval": {
+              "ci95": [
+                -0.0016571624562905962,
+                0.04701519638060421
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "2",
+            "low": 0.2,
+            "high": 0.3,
+            "hours": 1203,
+            "positive_hours": 168,
+            "patients": 99,
+            "observed": 0.1396508728179551,
+            "predicted": 0.2416874771808339,
+            "observed_interval": {
+              "ci95": [
+                0.09999615975422428,
+                0.19596919566216586
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.10203660436287877,
+            "gap_interval": {
+              "ci95": [
+                0.04341621421489217,
+                0.14291054017408486
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "3",
+            "low": 0.3,
+            "high": 0.4,
+            "hours": 521,
+            "positive_hours": 52,
+            "patients": 45,
+            "observed": 0.09980806142034548,
+            "predicted": 0.3402314357102555,
+            "observed_interval": {
+              "ci95": [
+                0.05429426578845409,
+                0.17559497081275255
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.24042337428990998,
+            "gap_interval": {
+              "ci95": [
+                0.16418160381805058,
+                0.28627752343643575
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "4",
+            "low": 0.4,
+            "high": 0.5,
+            "hours": 150,
+            "positive_hours": 26,
+            "patients": 21,
+            "observed": 0.17333333333333334,
+            "predicted": 0.43894559914107,
+            "observed_interval": {
+              "ci95": [
+                0.06210539796375744,
+                0.3098712967459932
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.26561226580773667,
+            "gap_interval": {
+              "ci95": [
+                0.12971473397547623,
+                0.3765127746199533
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "5",
+            "low": 0.5,
+            "high": 0.6,
+            "hours": 44,
+            "positive_hours": 13,
+            "patients": 10,
+            "observed": 0.29545454545454547,
+            "predicted": 0.538302786936117,
+            "observed_interval": {
+              "ci95": [
+                0.07142857142857142,
+                0.573375
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.24284824148157155,
+            "gap_interval": {
+              "ci95": [
+                -0.03003107865905335,
+                0.4605847829350986
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "6",
+            "low": 0.6,
+            "high": 0.7,
+            "hours": 6,
+            "positive_hours": 3,
+            "patients": 3,
+            "observed": 0.5,
+            "predicted": 0.6521117910898591,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                1.0
+              ],
+              "valid_replicates": 950
+            },
+            "calibration_gap": 0.15211179108985906,
+            "gap_interval": {
+              "ci95": [
+                -0.3613059712656699,
+                0.6566084827559437
+              ],
+              "valid_replicates": 950
+            }
+          },
+          {
+            "bin": "7",
+            "low": 0.7,
+            "high": 0.8,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "8",
+            "low": 0.8,
+            "high": 0.9,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "9",
+            "low": 0.9,
+            "high": 1.0,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "threshold_region",
+            "low": null,
+            "high": null,
+            "hours": 441962,
+            "positive_hours": 5699,
+            "patients": 18870,
+            "observed": 0.012894773758829945,
+            "predicted": 0.01526171940275153,
+            "observed_interval": {
+              "ci95": [
+                0.012006803785007217,
+                0.013785720963355756
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.002366945643921586,
+            "gap_interval": {
+              "ci95": [
+                0.0014702041107929908,
+                0.003259476851478411
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        ]
+      },
+      "transfer_gap_B_minus_A": {
+        "point": -0.16865135501314155,
+        "ci95": [
+          -0.23537981626158666,
+          -0.09477171844750103
+        ],
+        "valid_replicates": 1000
+      },
+      "pooled_random": {
+        "patients": 6052,
+        "hours": 230871,
+        "septic_patients": 441,
+        "positive_hours": 4170,
+        "auroc": 0.7442961147114439,
+        "sensitivity_hour": 0.6767386091127098,
+        "ppv": 0.039608129350999326,
+        "fpr_hour": 0.3018336928377025,
+        "alert_hours_per_100": 30.86052384231887,
+        "nonseptic_patients_alerted_fraction": 0.6654785243272144,
+        "early_case_sensitivity": 0.8843537414965986,
+        "median_warning_hours": 12.0,
+        "normalized_utility": 0.20711560789517378,
+        "abstention_fraction": 0.0,
+        "ece_10_bins": 0.0016318415686719838,
+        "brier": 0.017269677260344382,
+        "calibration_bins": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "n": 227830,
+            "observed": 0.01631040688232454,
+            "predicted": 0.014983397397869287
+          },
+          {
+            "low": 0.1,
+            "high": 0.2,
+            "n": 2274,
+            "observed": 0.1310466138962181,
+            "predicted": 0.13512146477437356
+          },
+          {
+            "low": 0.2,
+            "high": 0.3,
+            "n": 517,
+            "observed": 0.19148936170212766,
+            "predicted": 0.23958238216468525
+          },
+          {
+            "low": 0.3,
+            "high": 0.4,
+            "n": 177,
+            "observed": 0.192090395480226,
+            "predicted": 0.34029914515707277
+          },
+          {
+            "low": 0.4,
+            "high": 0.5,
+            "n": 58,
+            "observed": 0.22413793103448276,
+            "predicted": 0.43748701008263713
+          },
+          {
+            "low": 0.5,
+            "high": 0.6,
+            "n": 13,
+            "observed": 0.6153846153846154,
+            "predicted": 0.538361852711561
+          },
+          {
+            "low": 0.6,
+            "high": 0.7,
+            "n": 2,
+            "observed": 1.0,
+            "predicted": 0.6632348554914507
+          },
+          {
+            "low": 0.7,
+            "high": 0.8,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          }
+        ],
+        "subgroups": {
+          "age:65plus": {
+            "patients": 2857,
+            "hours": 112382,
+            "septic_patients": 214,
+            "positive_hours": 2024,
+            "auroc": 0.748748364736341,
+            "sensitivity_hour": 0.7040513833992095,
+            "ppv": 0.038517677586766136,
+            "fpr_hour": 0.322323710107106,
+            "alert_hours_per_100": 32.919862611450235,
+            "nonseptic_patients_alerted_fraction": 0.6954218690881574,
+            "early_case_sensitivity": 0.8878504672897196,
+            "median_warning_hours": 12.0,
+            "normalized_utility": 0.2013172714362682,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0010312006991147842,
+            "brier": 0.01726792594178432,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 110578,
+                "observed": 0.01596158367848939,
+                "predicted": 0.015498489754740576
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 1290,
+                "observed": 0.13488372093023257,
+                "predicted": 0.1358339797361001
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 330,
+                "observed": 0.17272727272727273,
+                "predicted": 0.24202359821139446
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 132,
+                "observed": 0.13636363636363635,
+                "predicted": 0.3400924377772815
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 42,
+                "observed": 0.11904761904761904,
+                "predicted": 0.43715590243981695
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 10,
+                "observed": 0.5,
+                "predicted": 0.5334026109218495
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "age:under65": {
+            "patients": 3195,
+            "hours": 118489,
+            "septic_patients": 227,
+            "positive_hours": 2146,
+            "auroc": 0.7412655831702575,
+            "sensitivity_hour": 0.6509785647716683,
+            "ppv": 0.04078593950718206,
+            "fpr_hour": 0.28239773772379945,
+            "alert_hours_per_100": 28.907324730565705,
+            "nonseptic_patients_alerted_fraction": 0.6388140161725068,
+            "early_case_sensitivity": 0.8810572687224669,
+            "median_warning_hours": 12.0,
+            "normalized_utility": 0.21255164814985086,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.002234938761187506,
+            "brier": 0.01727133831480865,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 117252,
+                "observed": 0.0166393750213216,
+                "predicted": 0.014497624168942586
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 984,
+                "observed": 0.12601626016260162,
+                "predicted": 0.13418737503796382
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 187,
+                "observed": 0.22459893048128343,
+                "predicted": 0.23527435384696307
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 45,
+                "observed": 0.35555555555555557,
+                "predicted": 0.34090548680446053
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 16,
+                "observed": 0.5,
+                "predicted": 0.43835616764504004
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 3,
+                "observed": 1.0,
+                "predicted": 0.5548926586772661
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 2,
+                "observed": 1.0,
+                "predicted": 0.6632348554914507
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "completeness:at_or_above_training_median": {
+            "patients": 3069,
+            "hours": 123916,
+            "septic_patients": 317,
+            "positive_hours": 3016,
+            "auroc": 0.7370679261199711,
+            "sensitivity_hour": 0.7112068965517241,
+            "ppv": 0.04720614450141949,
+            "fpr_hour": 0.3580976013234078,
+            "alert_hours_per_100": 36.669195261306044,
+            "nonseptic_patients_alerted_fraction": 0.7427325581395349,
+            "early_case_sensitivity": 0.9053627760252366,
+            "median_warning_hours": 12,
+            "normalized_utility": 0.3029732225300105,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0055610210923867235,
+            "brier": 0.023057503808571984,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 121714,
+                "observed": 0.02182164746865603,
+                "predicted": 0.01658072804393974
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 1650,
+                "observed": 0.14424242424242426,
+                "predicted": 0.1354736499160008
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 381,
+                "observed": 0.2047244094488189,
+                "predicted": 0.23938433167992237
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 113,
+                "observed": 0.21238938053097345,
+                "predicted": 0.33812212797598357
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 44,
+                "observed": 0.25,
+                "predicted": 0.434423935042221
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 12,
+                "observed": 0.5833333333333334,
+                "predicted": 0.5386390897112795
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 2,
+                "observed": 1.0,
+                "predicted": 0.6632348554914507
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "completeness:below_training_median": {
+            "patients": 2983,
+            "hours": 106955,
+            "septic_patients": 124,
+            "positive_hours": 1154,
+            "auroc": 0.7280854526655671,
+            "sensitivity_hour": 0.5866551126516465,
+            "ppv": 0.026231159672982292,
+            "fpr_hour": 0.23754028789898016,
+            "alert_hours_per_100": 24.13070917675658,
+            "nonseptic_patients_alerted_fraction": 0.5911157747464149,
+            "early_case_sensitivity": 0.8306451612903226,
+            "median_warning_hours": 12,
+            "normalized_utility": -0.04825779938646437,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.003624924056162217,
+            "brier": 0.010564013059978138,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 106116,
+                "observed": 0.009989068566474425,
+                "predicted": 0.013151274982250348
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 624,
+                "observed": 0.09615384615384616,
+                "predicted": 0.13419020598641695
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 136,
+                "observed": 0.15441176470588236,
+                "predicted": 0.24013721477273417
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 64,
+                "observed": 0.15625,
+                "predicted": 0.34414294111743343
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 14,
+                "observed": 0.14285714285714285,
+                "predicted": 0.4471138173525166
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 1,
+                "observed": 1.0,
+                "predicted": 0.5350350087149393
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "sex:0": {
+            "patients": 2675,
+            "hours": 102605,
+            "septic_patients": 208,
+            "positive_hours": 1972,
+            "auroc": 0.7397496867143356,
+            "sensitivity_hour": 0.6313387423935092,
+            "ppv": 0.04461086426831016,
+            "fpr_hour": 0.26495284846919004,
+            "alert_hours_per_100": 27.19945421763072,
+            "nonseptic_patients_alerted_fraction": 0.6108633968382651,
+            "early_case_sensitivity": 0.8461538461538461,
+            "median_warning_hours": 12.0,
+            "normalized_utility": 0.24444926423971583,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.003870424387095692,
+            "brier": 0.018345719662628806,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 101472,
+                "observed": 0.017315121412803534,
+                "predicted": 0.013970606694786294
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 855,
+                "observed": 0.17660818713450294,
+                "predicted": 0.1346659995751002
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 169,
+                "observed": 0.25443786982248523,
+                "predicted": 0.24046157765498402
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 75,
+                "observed": 0.22666666666666666,
+                "predicted": 0.3361245123649334
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 28,
+                "observed": 0.10714285714285714,
+                "predicted": 0.43366351657026975
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 6,
+                "observed": 0.16666666666666666,
+                "predicted": 0.5293026900622596
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "sex:1": {
+            "patients": 3377,
+            "hours": 128266,
+            "septic_patients": 233,
+            "positive_hours": 2198,
+            "auroc": 0.7526612928510958,
+            "sensitivity_hour": 0.7174704276615105,
+            "ppv": 0.03638670973696354,
+            "fpr_hour": 0.3312735983754799,
+            "alert_hours_per_100": 33.78915690829994,
+            "nonseptic_patients_alerted_fraction": 0.7083333333333334,
+            "early_case_sensitivity": 0.9184549356223176,
+            "median_warning_hours": 12.0,
+            "normalized_utility": 0.17355221910576069,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0010486084665403716,
+            "brier": 0.01640890877386789,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 126358,
+                "observed": 0.015503569223950997,
+                "predicted": 0.015796720639953188
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 1419,
+                "observed": 0.10359408033826638,
+                "predicted": 0.13539589940818522
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 348,
+                "observed": 0.16091954022988506,
+                "predicted": 0.23915541653864933
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 102,
+                "observed": 0.16666666666666666,
+                "predicted": 0.3433687280924693
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 30,
+                "observed": 0.3333333333333333,
+                "predicted": 0.4410556040275134
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 7,
+                "observed": 1.0,
+                "predicted": 0.5461268492681051
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 2,
+                "observed": 1.0,
+                "predicted": 0.6632348554914507
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "unit:1": {
+            "patients": 1858,
+            "hours": 69588,
+            "septic_patients": 139,
+            "positive_hours": 1316,
+            "auroc": 0.7077413181620025,
+            "sensitivity_hour": 0.6405775075987842,
+            "ppv": 0.03590442523105754,
+            "fpr_hour": 0.3315561284274666,
+            "alert_hours_per_100": 33.74001264585848,
+            "nonseptic_patients_alerted_fraction": 0.7172774869109948,
+            "early_case_sensitivity": 0.8920863309352518,
+            "median_warning_hours": 11.0,
+            "normalized_utility": 0.14472740134404669,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.001307733833014055,
+            "brier": 0.018159479410329502,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 68508,
+                "observed": 0.016932329071057396,
+                "predicted": 0.016073046377740322
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 808,
+                "observed": 0.12747524752475248,
+                "predicted": 0.13415283489788704
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 184,
+                "observed": 0.17391304347826086,
+                "predicted": 0.24077362054526258
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 67,
+                "observed": 0.19402985074626866,
+                "predicted": 0.3447538768191397
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 18,
+                "observed": 0.2777777777777778,
+                "predicted": 0.44759703808886886
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 2,
+                "observed": 1.0,
+                "predicted": 0.5319808595352844
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 1,
+                "observed": 1.0,
+                "predicted": 0.6542882732164672
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "unit:2": {
+            "patients": 1880,
+            "hours": 71211,
+            "septic_patients": 105,
+            "positive_hours": 981,
+            "auroc": 0.7468421872330654,
+            "sensitivity_hour": 0.6085626911314985,
+            "ppv": 0.04079262043047489,
+            "fpr_hour": 0.19988608856613982,
+            "alert_hours_per_100": 20.5516001741304,
+            "nonseptic_patients_alerted_fraction": 0.5983098591549296,
+            "early_case_sensitivity": 0.7904761904761904,
+            "median_warning_hours": 12,
+            "normalized_utility": 0.2019751109331725,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.001046428618355669,
+            "brier": 0.013105644851486315,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 70746,
+                "observed": 0.012453000876374637,
+                "predicted": 0.01186032875681006
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 367,
+                "observed": 0.1989100817438692,
+                "predicted": 0.13527382822206413
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 72,
+                "observed": 0.16666666666666666,
+                "predicted": 0.23355312152181687
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 15,
+                "observed": 0.4666666666666667,
+                "predicted": 0.33317637749831525
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 6,
+                "observed": 0.5,
+                "predicted": 0.44813980857930574
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 4,
+                "observed": 1.0,
+                "predicted": 0.5559043173365504
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 1,
+                "observed": 1.0,
+                "predicted": 0.6721814377664341
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "unit:unknown": {
+            "patients": 2314,
+            "hours": 90072,
+            "septic_patients": 197,
+            "positive_hours": 1873,
+            "auroc": 0.7559963612354136,
+            "sensitivity_hour": 0.7378537106246663,
+            "ppv": 0.04170942234562685,
+            "fpr_hour": 0.3600040816789306,
+            "alert_hours_per_100": 36.78612665423217,
+            "nonseptic_patients_alerted_fraction": 0.6797354747283892,
+            "early_case_sensitivity": 0.9289340101522843,
+            "median_warning_hours": 12,
+            "normalized_utility": 0.25309881866302186,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.002953008434786983,
+            "brier": 0.019874319766939402,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 88576,
+                "observed": 0.01891031430635838,
+                "predicted": 0.016635029236825336
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 1099,
+                "observed": 0.11101000909918107,
+                "predicted": 0.13578273461504572
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 261,
+                "observed": 0.210727969348659,
+                "predicted": 0.24040582624231085
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 95,
+                "observed": 0.14736842105263157,
+                "predicted": 0.3382820345625767
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 34,
+                "observed": 0.14705882352941177,
+                "predicted": 0.43025473669757297
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 7,
+                "observed": 0.2857142857142857,
+                "predicted": 0.5301607281190747
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          }
+        },
+        "bootstrap": {
+          "replicates": 1000,
+          "valid_utility_replicates": 1000,
+          "utility_delta_vs_sirs_ci95": [
+            0.12635726079351658,
+            0.20607581355507712
+          ],
+          "sensitivity_delta_vs_sirs_ci95": [
+            0.12971877375221688,
+            0.20904761904761904
+          ],
+          "method": "paired patient percentile bootstrap; fixed model"
+        }
+      },
+      "threshold": 0.01670359348473498
+    },
+    "2026": {
+      "A_test": {
+        "utility": 0.27339280728915516,
+        "utility_interval": {
+          "ci95": [
+            0.20838874860143783,
+            0.3292356819853288
+          ],
+          "valid_replicates": 1000
+        },
+        "subgroups": {
+          "age:65plus": {
+            "patients": 1541,
+            "hours": 59827,
+            "septic_patients": 130,
+            "positive_hours": 1241,
+            "sensitivity_hour": 0.645447219983884,
+            "early_case_sensitivity": 0.8692307692307693,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5708078502938599,
+                0.7070016239466292
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8046875,
+                0.9242456073338425
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.028474272437414072,
+            "gap_interval": {
+              "ci95": [
+                -0.07597997865869936,
+                0.018435699516105433
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "age:under65": {
+            "patients": 1510,
+            "hours": 56612,
+            "septic_patients": 139,
+            "positive_hours": 1332,
+            "sensitivity_hour": 0.7004504504504504,
+            "early_case_sensitivity": 0.9136690647482014,
+            "sensitivity_interval": {
+              "ci95": [
+                0.6405847239687481,
+                0.75708395819714
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8656716417910447,
+                0.9562123135512536
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.02652895802915234,
+            "gap_interval": {
+              "ci95": [
+                -0.018016435363305692,
+                0.06780749615224052
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:at_or_above_training_median": {
+            "patients": 1550,
+            "hours": 62013,
+            "septic_patients": 178,
+            "positive_hours": 1710,
+            "sensitivity_hour": 0.6964912280701754,
+            "early_case_sensitivity": 0.9044943820224719,
+            "sensitivity_interval": {
+              "ci95": [
+                0.6410913547752063,
+                0.7498449200267796
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8564080459770115,
+                0.9444529652351737
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.02256973564887732,
+            "gap_interval": {
+              "ci95": [
+                -0.008531661094263256,
+                0.05619120827979988
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:below_training_median": {
+            "patients": 1501,
+            "hours": 54426,
+            "septic_patients": 91,
+            "positive_hours": 863,
+            "sensitivity_hour": 0.6292004634994206,
+            "early_case_sensitivity": 0.8681318681318682,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5422817656025826,
+                0.7050247961065009
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7894736842105263,
+                0.9382842025699168
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.04472102892187746,
+            "gap_interval": {
+              "ci95": [
+                -0.10894349064889973,
+                0.017705394342377185
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:0": {
+            "patients": 1222,
+            "hours": 47195,
+            "septic_patients": 94,
+            "positive_hours": 905,
+            "sensitivity_hour": 0.6497237569060773,
+            "early_case_sensitivity": 0.851063829787234,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5669567158328737,
+                0.7236305869370385
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7737824675324676,
+                0.9250132978723404
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.024197735515220753,
+            "gap_interval": {
+              "ci95": [
+                -0.08436509200424441,
+                0.03890298632317341
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:1": {
+            "patients": 1829,
+            "hours": 69244,
+            "septic_patients": 175,
+            "positive_hours": 1668,
+            "sensitivity_hour": 0.6870503597122302,
+            "early_case_sensitivity": 0.9142857142857143,
+            "sensitivity_interval": {
+              "ci95": [
+                0.6282405411263581,
+                0.7392690685977916
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8681318681318682,
+                0.9536584673604541
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.0131288672909321,
+            "gap_interval": {
+              "ci95": [
+                -0.020098844255949395,
+                0.04616669519654135
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:1": {
+            "patients": 810,
+            "hours": 29927,
+            "septic_patients": 91,
+            "positive_hours": 870,
+            "sensitivity_hour": 0.6735632183908046,
+            "early_case_sensitivity": 0.9120879120879121,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5921202880273676,
+                0.7520611879307532
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8482114602169982,
+                0.9677589134125637
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.0003582740304934884,
+            "gap_interval": {
+              "ci95": [
+                -0.06289026010429342,
+                0.06179955966519681
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:2": {
+            "patients": 796,
+            "hours": 28381,
+            "septic_patients": 34,
+            "positive_hours": 329,
+            "sensitivity_hour": 0.3191489361702128,
+            "early_case_sensitivity": 0.6470588235294118,
+            "sensitivity_interval": {
+              "ci95": [
+                0.20100515463917526,
+                0.443409602178546
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.4722222222222222,
+                0.8064516129032258
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.3547725562510853,
+            "gap_interval": {
+              "ci95": [
+                -0.4664969957201178,
+                -0.23710631131807552
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:unknown": {
+            "patients": 1445,
+            "hours": 58131,
+            "septic_patients": 144,
+            "positive_hours": 1374,
+            "sensitivity_hour": 0.7590975254730713,
+            "early_case_sensitivity": 0.9375,
+            "sensitivity_interval": {
+              "ci95": [
+                0.7053313785224676,
+                0.8106579639039776
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8962914862914863,
+                0.9736885104919161
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.08517603305177324,
+            "gap_interval": {
+              "ci95": [
+                0.04414675089445068,
+                0.1299683212026739
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        },
+        "calibration": [
+          {
+            "bin": "0",
+            "low": 0.0,
+            "high": 0.1,
+            "hours": 114553,
+            "positive_hours": 2276,
+            "patients": 3050,
+            "observed": 0.01986853246968652,
+            "predicted": 0.021727658735219302,
+            "observed_interval": {
+              "ci95": [
+                0.01751234771589616,
+                0.022296016296915598
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.0018591262655327805,
+            "gap_interval": {
+              "ci95": [
+                -0.00041616371596404835,
+                0.004190052119631899
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "1",
+            "low": 0.1,
+            "high": 0.2,
+            "hours": 1635,
+            "positive_hours": 244,
+            "patients": 310,
+            "observed": 0.1492354740061162,
+            "predicted": 0.131500341953713,
+            "observed_interval": {
+              "ci95": [
+                0.12569716347579804,
+                0.1749850802290443
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": -0.017735132052403214,
+            "gap_interval": {
+              "ci95": [
+                -0.04415551671042005,
+                0.006312453366775973
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "2",
+            "low": 0.2,
+            "high": 0.3,
+            "hours": 200,
+            "positive_hours": 41,
+            "patients": 65,
+            "observed": 0.205,
+            "predicted": 0.23438512404714715,
+            "observed_interval": {
+              "ci95": [
+                0.13767817625618328,
+                0.2857335907335907
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.029385124047147146,
+            "gap_interval": {
+              "ci95": [
+                -0.05016646485944644,
+                0.0960818837216784
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "3",
+            "low": 0.3,
+            "high": 0.4,
+            "hours": 35,
+            "positive_hours": 6,
+            "patients": 23,
+            "observed": 0.17142857142857143,
+            "predicted": 0.33728960396086555,
+            "observed_interval": {
+              "ci95": [
+                0.04,
+                0.3044314381270902
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.16586103253229412,
+            "gap_interval": {
+              "ci95": [
+                0.03224028885439623,
+                0.2983563817672316
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "4",
+            "low": 0.4,
+            "high": 0.5,
+            "hours": 7,
+            "positive_hours": 3,
+            "patients": 7,
+            "observed": 0.42857142857142855,
+            "predicted": 0.44126468347083375,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                0.8345238095238084
+              ],
+              "valid_replicates": 999
+            },
+            "calibration_gap": 0.012693254899405204,
+            "gap_interval": {
+              "ci95": [
+                -0.40967400514001623,
+                0.4417096764427569
+              ],
+              "valid_replicates": 999
+            }
+          },
+          {
+            "bin": "5",
+            "low": 0.5,
+            "high": 0.6,
+            "hours": 8,
+            "positive_hours": 2,
+            "patients": 7,
+            "observed": 0.25,
+            "predicted": 0.5315285287216533,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                0.5
+              ],
+              "valid_replicates": 998
+            },
+            "calibration_gap": 0.28152852872165335,
+            "gap_interval": {
+              "ci95": [
+                0.012466486835787983,
+                0.5476531690794944
+              ],
+              "valid_replicates": 998
+            }
+          },
+          {
+            "bin": "6",
+            "low": 0.6,
+            "high": 0.7,
+            "hours": 1,
+            "positive_hours": 1,
+            "patients": 1,
+            "observed": 1.0,
+            "predicted": 0.6624673343602931,
+            "observed_interval": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "valid_replicates": 647
+            },
+            "calibration_gap": -0.33753266563970685,
+            "gap_interval": {
+              "ci95": [
+                -0.33753266563970685,
+                -0.33753266563970685
+              ],
+              "valid_replicates": 647
+            }
+          },
+          {
+            "bin": "7",
+            "low": 0.7,
+            "high": 0.8,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "8",
+            "low": 0.8,
+            "high": 0.9,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "9",
+            "low": 0.9,
+            "high": 1.0,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "threshold_region",
+            "low": null,
+            "high": null,
+            "hours": 75667,
+            "positive_hours": 1401,
+            "patients": 2976,
+            "observed": 0.018515336936841688,
+            "predicted": 0.022059026253895657,
+            "observed_interval": {
+              "ci95": [
+                0.016023785001075826,
+                0.021089951399694162
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.003543689317053968,
+            "gap_interval": {
+              "ci95": [
+                0.0009721256044972316,
+                0.005965971289540794
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        ]
+      },
+      "B_transfer": {
+        "utility": 0.09474844406291201,
+        "utility_interval": {
+          "ci95": [
+            0.06373173897657283,
+            0.1263549414736505
+          ],
+          "valid_replicates": 1000
+        },
+        "subgroups": {
+          "age:65plus": {
+            "patients": 8904,
+            "hours": 347370,
+            "septic_patients": 515,
+            "positive_hours": 4874,
+            "sensitivity_hour": 0.5475995075913008,
+            "early_case_sensitivity": 0.8271844660194175,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5122295054087547,
+                0.5834319853388604
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7928687751251128,
+                0.8621391280454296
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.06021546306439918,
+            "gap_interval": {
+              "ci95": [
+                0.03292448260109103,
+                0.08656780429796962
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "age:under65": {
+            "patients": 11096,
+            "hours": 414625,
+            "septic_patients": 627,
+            "positive_hours": 5906,
+            "sensitivity_hour": 0.4376904842533017,
+            "early_case_sensitivity": 0.7033492822966507,
+            "sensitivity_interval": {
+              "ci95": [
+                0.40575997050491036,
+                0.468687926141837
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.667751058506059,
+                0.7390723832831325
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.049693560273599946,
+            "gap_interval": {
+              "ci95": [
+                -0.07163328006215748,
+                -0.027989705405489926
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:at_or_above_training_median": {
+            "patients": 7804,
+            "hours": 321555,
+            "septic_patients": 763,
+            "positive_hours": 7271,
+            "sensitivity_hour": 0.4883784898913492,
+            "early_case_sensitivity": 0.7824377457404981,
+            "sensitivity_interval": {
+              "ci95": [
+                0.4619597118820598,
+                0.516810261466497
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7530805520349246,
+                0.812597825431976
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.0009944453644475382,
+            "gap_interval": {
+              "ci95": [
+                -0.015964609464104346,
+                0.01729462388467701
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "completeness:below_training_median": {
+            "patients": 12196,
+            "hours": 440440,
+            "septic_patients": 379,
+            "positive_hours": 3509,
+            "sensitivity_hour": 0.4853234539754916,
+            "early_case_sensitivity": 0.712401055408971,
+            "sensitivity_interval": {
+              "ci95": [
+                0.44283007142721814,
+                0.5283461663875262
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.6684628968949073,
+                0.7581995664534951
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.0020605905514100575,
+            "gap_interval": {
+              "ci95": [
+                -0.03583807835933296,
+                0.03341810877547817
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:0": {
+            "patients": 9268,
+            "hours": 350416,
+            "septic_patients": 495,
+            "positive_hours": 4664,
+            "sensitivity_hour": 0.47427101200686106,
+            "early_case_sensitivity": 0.7434343434343434,
+            "sensitivity_interval": {
+              "ci95": [
+                0.4368740861847019,
+                0.5109910366820253
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7041611842105263,
+                0.7812561515748031
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.01311303252004059,
+            "gap_interval": {
+              "ci95": [
+                -0.04026015155490326,
+                0.014929258464041693
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "sex:1": {
+            "patients": 10732,
+            "hours": 411579,
+            "septic_patients": 647,
+            "positive_hours": 6116,
+            "sensitivity_hour": 0.4973839110529758,
+            "early_case_sensitivity": 0.7712519319938176,
+            "sensitivity_interval": {
+              "ci95": [
+                0.4670512412977665,
+                0.5273547368783056
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7394528670236501,
+                0.8041175212913801
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.009999866526074153,
+            "gap_interval": {
+              "ci95": [
+                -0.011301106905697094,
+                0.030871547702823295
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:1": {
+            "patients": 6923,
+            "hours": 262007,
+            "septic_patients": 390,
+            "positive_hours": 3654,
+            "sensitivity_hour": 0.6146688560481663,
+            "early_case_sensitivity": 0.8717948717948718,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5758897744138795,
+                0.6501648743149214
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.8354422488083588,
+                0.90577561105356
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.1272848115212647,
+            "gap_interval": {
+              "ci95": [
+                0.09532982859032865,
+                0.15803750401344535
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:2": {
+            "patients": 6982,
+            "hours": 274193,
+            "septic_patients": 428,
+            "positive_hours": 4058,
+            "sensitivity_hour": 0.32552981764415967,
+            "early_case_sensitivity": 0.6098130841121495,
+            "sensitivity_interval": {
+              "ci95": [
+                0.29184517958045186,
+                0.3618361509121257
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.5648954400307881,
+                0.6582990618954335
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": -0.16185422688274198,
+            "gap_interval": {
+              "ci95": [
+                -0.1901412304464228,
+                -0.13291545516896106
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          "unit:unknown": {
+            "patients": 6095,
+            "hours": 225795,
+            "septic_patients": 324,
+            "positive_hours": 3068,
+            "sensitivity_hour": 0.5498696219035202,
+            "early_case_sensitivity": 0.8209876543209876,
+            "sensitivity_interval": {
+              "ci95": [
+                0.5088831534161216,
+                0.5930684874200681
+              ],
+              "valid_replicates": 1000
+            },
+            "early_case_interval": {
+              "ci95": [
+                0.7795956510594668,
+                0.8590174936736714
+              ],
+              "valid_replicates": 1000
+            },
+            "gap_to_overall": 0.06248557737661853,
+            "gap_interval": {
+              "ci95": [
+                0.026797496274743964,
+                0.0999470966416246
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        },
+        "calibration": [
+          {
+            "bin": "0",
+            "low": 0.0,
+            "high": 0.1,
+            "hours": 756531,
+            "positive_hours": 10026,
+            "patients": 20000,
+            "observed": 0.013252596390630391,
+            "predicted": 0.016897352523560692,
+            "observed_interval": {
+              "ci95": [
+                0.01250936442488111,
+                0.013960538215932515
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.0036447561329303033,
+            "gap_interval": {
+              "ci95": [
+                0.002910626988235065,
+                0.004394171992036755
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "1",
+            "low": 0.1,
+            "high": 0.2,
+            "hours": 4598,
+            "positive_hours": 618,
+            "patients": 822,
+            "observed": 0.13440626359286648,
+            "predicted": 0.13236379781991608,
+            "observed_interval": {
+              "ci95": [
+                0.11121211342210752,
+                0.16238086536241458
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": -0.0020424657729503693,
+            "gap_interval": {
+              "ci95": [
+                -0.031451317167737976,
+                0.022303816320010564
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "2",
+            "low": 0.2,
+            "high": 0.3,
+            "hours": 725,
+            "positive_hours": 97,
+            "patients": 149,
+            "observed": 0.13379310344827586,
+            "predicted": 0.23908195513392327,
+            "observed_interval": {
+              "ci95": [
+                0.08667139454598978,
+                0.20001644736842106
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.10528885168564742,
+            "gap_interval": {
+              "ci95": [
+                0.03799308591288339,
+                0.15361507100012756
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "3",
+            "low": 0.3,
+            "high": 0.4,
+            "hours": 113,
+            "positive_hours": 26,
+            "patients": 43,
+            "observed": 0.23008849557522124,
+            "predicted": 0.3362667086936783,
+            "observed_interval": {
+              "ci95": [
+                0.1363496071829405,
+                0.3793103448275862
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.10617821311845708,
+            "gap_interval": {
+              "ci95": [
+                -0.039276037488491296,
+                0.19844690626750944
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "4",
+            "low": 0.4,
+            "high": 0.5,
+            "hours": 20,
+            "positive_hours": 8,
+            "patients": 15,
+            "observed": 0.4,
+            "predicted": 0.4347000710609021,
+            "observed_interval": {
+              "ci95": [
+                0.17851890756302521,
+                0.6875
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.034700071060902095,
+            "gap_interval": {
+              "ci95": [
+                -0.2513655441167876,
+                0.2651502028316276
+              ],
+              "valid_replicates": 1000
+            }
+          },
+          {
+            "bin": "5",
+            "low": 0.5,
+            "high": 0.6,
+            "hours": 6,
+            "positive_hours": 3,
+            "patients": 6,
+            "observed": 0.5,
+            "predicted": 0.5505366608118715,
+            "observed_interval": {
+              "ci95": [
+                0.0,
+                1.0
+              ],
+              "valid_replicates": 999
+            },
+            "calibration_gap": 0.050536660811871505,
+            "gap_interval": {
+              "ci95": [
+                -0.4602047092539047,
+                0.5587014616254301
+              ],
+              "valid_replicates": 999
+            }
+          },
+          {
+            "bin": "6",
+            "low": 0.6,
+            "high": 0.7,
+            "hours": 2,
+            "positive_hours": 2,
+            "patients": 1,
+            "observed": 1.0,
+            "predicted": 0.6298171307814477,
+            "observed_interval": {
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "valid_replicates": 616
+            },
+            "calibration_gap": -0.37018286921855226,
+            "gap_interval": {
+              "ci95": [
+                -0.37018286921855226,
+                -0.37018286921855226
+              ],
+              "valid_replicates": 616
+            }
+          },
+          {
+            "bin": "7",
+            "low": 0.7,
+            "high": 0.8,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "8",
+            "low": 0.8,
+            "high": 0.9,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "9",
+            "low": 0.9,
+            "high": 1.0,
+            "hours": 0,
+            "positive_hours": 0,
+            "patients": 0,
+            "observed": null,
+            "predicted": null,
+            "observed_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            },
+            "calibration_gap": null,
+            "gap_interval": {
+              "ci95": [
+                null,
+                null
+              ],
+              "valid_replicates": 0
+            }
+          },
+          {
+            "bin": "threshold_region",
+            "low": null,
+            "high": null,
+            "hours": 429054,
+            "positive_hours": 6150,
+            "patients": 18517,
+            "observed": 0.014333860073557175,
+            "predicted": 0.02038542345917511,
+            "observed_interval": {
+              "ci95": [
+                0.013419135497166727,
+                0.01528619950511032
+              ],
+              "valid_replicates": 1000
+            },
+            "calibration_gap": 0.006051563385617936,
+            "gap_interval": {
+              "ci95": [
+                0.005106718106773345,
+                0.006987229727037879
+              ],
+              "valid_replicates": 1000
+            }
+          }
+        ]
+      },
+      "transfer_gap_B_minus_A": {
+        "point": -0.17864436322624316,
+        "ci95": [
+          -0.2391122430166633,
+          -0.10628763424840625
+        ],
+        "valid_replicates": 1000
+      },
+      "pooled_random": {
+        "patients": 6052,
+        "hours": 231655,
+        "septic_patients": 441,
+        "positive_hours": 4209,
+        "auroc": 0.7457007232900652,
+        "sensitivity_hour": 0.6612021857923497,
+        "ppv": 0.04182572364663801,
+        "fpr_hour": 0.28030829295744925,
+        "alert_hours_per_100": 28.72288532516026,
+        "nonseptic_patients_alerted_fraction": 0.7385492782035288,
+        "early_case_sensitivity": 0.9047619047619048,
+        "median_warning_hours": 12,
+        "normalized_utility": 0.22667793599850505,
+        "abstention_fraction": 0.0,
+        "ece_10_bins": 0.0011633201976211675,
+        "brier": 0.017486442781825897,
+        "calibration_bins": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "n": 228402,
+            "observed": 0.016580415232791308,
+            "predicted": 0.015941670547017006
+          },
+          {
+            "low": 0.1,
+            "high": 0.2,
+            "n": 2586,
+            "observed": 0.11987625676720805,
+            "predicted": 0.13368483711793003
+          },
+          {
+            "low": 0.2,
+            "high": 0.3,
+            "n": 452,
+            "observed": 0.1504424778761062,
+            "predicted": 0.2389914354586001
+          },
+          {
+            "low": 0.3,
+            "high": 0.4,
+            "n": 121,
+            "observed": 0.18181818181818182,
+            "predicted": 0.3380447680185727
+          },
+          {
+            "low": 0.4,
+            "high": 0.5,
+            "n": 47,
+            "observed": 0.2978723404255319,
+            "predicted": 0.4427591475481157
+          },
+          {
+            "low": 0.5,
+            "high": 0.6,
+            "n": 21,
+            "observed": 0.09523809523809523,
+            "predicted": 0.5396327613677178
+          },
+          {
+            "low": 0.6,
+            "high": 0.7,
+            "n": 13,
+            "observed": 0.07692307692307693,
+            "predicted": 0.6530970418520247
+          },
+          {
+            "low": 0.7,
+            "high": 0.8,
+            "n": 6,
+            "observed": 0.3333333333333333,
+            "predicted": 0.7530004720442477
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "n": 7,
+            "observed": 0.42857142857142855,
+            "predicted": 0.830229973626073
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          }
+        ],
+        "subgroups": {
+          "age:65plus": {
+            "patients": 2857,
+            "hours": 112243,
+            "septic_patients": 201,
+            "positive_hours": 1917,
+            "auroc": 0.7307451234460255,
+            "sensitivity_hour": 0.6577986437141367,
+            "ppv": 0.036296125726786026,
+            "fpr_hour": 0.3034733426390878,
+            "alert_hours_per_100": 30.95248701478043,
+            "nonseptic_patients_alerted_fraction": 0.7767319277108434,
+            "early_case_sensitivity": 0.8756218905472637,
+            "median_warning_hours": 12.0,
+            "normalized_utility": 0.15723361493391624,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0015976134537081055,
+            "brier": 0.016499682259125008,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 110698,
+                "observed": 0.015619071708612622,
+                "predicted": 0.016637740973840794
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 1232,
+                "observed": 0.11201298701298701,
+                "predicted": 0.13279204064929048
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 219,
+                "observed": 0.1324200913242009,
+                "predicted": 0.23772622382310954
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 55,
+                "observed": 0.21818181818181817,
+                "predicted": 0.33648334978354505
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 21,
+                "observed": 0.2857142857142857,
+                "predicted": 0.44705410059179795
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 11,
+                "observed": 0.18181818181818182,
+                "predicted": 0.5440025908913296
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 4,
+                "observed": 0.0,
+                "predicted": 0.6674402243305706
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 2,
+                "observed": 0.5,
+                "predicted": 0.7610443512429552
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 1,
+                "observed": 0.0,
+                "predicted": 0.8238410150081905
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "age:under65": {
+            "patients": 3195,
+            "hours": 119412,
+            "septic_patients": 240,
+            "positive_hours": 2292,
+            "auroc": 0.7596748762773105,
+            "sensitivity_hour": 0.6640488656195462,
+            "ppv": 0.047867656308969685,
+            "fpr_hour": 0.2584870218579235,
+            "alert_hours_per_100": 26.62713965095635,
+            "nonseptic_patients_alerted_fraction": 0.7042301184433164,
+            "early_case_sensitivity": 0.9291666666666667,
+            "median_warning_hours": 11,
+            "normalized_utility": 0.2852081538903276,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0026437654016332416,
+            "brier": 0.01841396230540406,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 117704,
+                "observed": 0.017484537483857813,
+                "predicted": 0.015287031757268659
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 1354,
+                "observed": 0.12703101920236337,
+                "predicted": 0.1344971895916109
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 233,
+                "observed": 0.16738197424892703,
+                "predicted": 0.2401806257941041
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 66,
+                "observed": 0.15151515151515152,
+                "predicted": 0.3393459498810958
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 26,
+                "observed": 0.3076923076923077,
+                "predicted": 0.43929014701283386
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 10,
+                "observed": 0.0,
+                "predicted": 0.5348259488917446
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 9,
+                "observed": 0.1111111111111111,
+                "predicted": 0.646722294083782
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 4,
+                "observed": 0.25,
+                "predicted": 0.7489785324448939
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 6,
+                "observed": 0.5,
+                "predicted": 0.8312948000623868
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "completeness:at_or_above_training_median": {
+            "patients": 3051,
+            "hours": 123367,
+            "septic_patients": 300,
+            "positive_hours": 2885,
+            "auroc": 0.7317009563867052,
+            "sensitivity_hour": 0.698786828422877,
+            "ppv": 0.04627461782123674,
+            "fpr_hour": 0.34486479308112417,
+            "alert_hours_per_100": 35.31414397691441,
+            "nonseptic_patients_alerted_fraction": 0.8684114867320974,
+            "early_case_sensitivity": 0.9466666666666667,
+            "median_warning_hours": 12.0,
+            "normalized_utility": 0.2878257914708061,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.003939069937468773,
+            "brier": 0.022398516827877128,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 120853,
+                "observed": 0.021108288581996308,
+                "predicted": 0.01789387090999791
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 1951,
+                "observed": 0.11993849308047155,
+                "predicted": 0.13390180862557294
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 376,
+                "observed": 0.1595744680851064,
+                "predicted": 0.23994280067603546
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 106,
+                "observed": 0.18867924528301888,
+                "predicted": 0.33964854065600414
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 40,
+                "observed": 0.3,
+                "predicted": 0.4427711327222547
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 18,
+                "observed": 0.1111111111111111,
+                "predicted": 0.539032277633978
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 12,
+                "observed": 0.08333333333333333,
+                "predicted": 0.6501412597180649
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 5,
+                "observed": 0.4,
+                "predicted": 0.7599206786318916
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 6,
+                "observed": 0.5,
+                "predicted": 0.8334717088985162
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "completeness:below_training_median": {
+            "patients": 3001,
+            "hours": 108288,
+            "septic_patients": 141,
+            "positive_hours": 1324,
+            "auroc": 0.7431703876200378,
+            "sensitivity_hour": 0.5793051359516617,
+            "ppv": 0.033388472923559114,
+            "fpr_hour": 0.20759320893010733,
+            "alert_hours_per_100": 21.21380023640662,
+            "nonseptic_patients_alerted_fraction": 0.6136363636363636,
+            "early_case_sensitivity": 0.8156028368794326,
+            "median_warning_hours": 11,
+            "normalized_utility": 0.0920098785142354,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0024813516713931617,
+            "brier": 0.011890367142427232,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 107549,
+                "observed": 0.011492436005913584,
+                "predicted": 0.013747979573903998
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 635,
+                "observed": 0.11968503937007874,
+                "predicted": 0.1330182049739752
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 76,
+                "observed": 0.10526315789473684,
+                "predicted": 0.23428468122497237
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 15,
+                "observed": 0.13333333333333333,
+                "predicted": 0.3267114413807243
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 7,
+                "observed": 0.2857142857142857,
+                "predicted": 0.44269066083874986
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 3,
+                "observed": 0.0,
+                "predicted": 0.5432356637701566
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 1,
+                "observed": 0.0,
+                "predicted": 0.6885664274595417
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 1,
+                "observed": 0.0,
+                "predicted": 0.7183994391060278
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 1,
+                "observed": 0.0,
+                "predicted": 0.8107795619914138
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "sex:0": {
+            "patients": 2622,
+            "hours": 99854,
+            "septic_patients": 170,
+            "positive_hours": 1623,
+            "auroc": 0.7552110607440445,
+            "sensitivity_hour": 0.6414048059149723,
+            "ppv": 0.04041305951317986,
+            "fpr_hour": 0.25163135873604053,
+            "alert_hours_per_100": 25.796663128167125,
+            "nonseptic_patients_alerted_fraction": 0.7075856443719413,
+            "early_case_sensitivity": 0.8823529411764706,
+            "median_warning_hours": 11.5,
+            "normalized_utility": 0.2030279142158372,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0004643945260667656,
+            "brier": 0.015651327947483046,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 98772,
+                "observed": 0.0150245008706921,
+                "predicted": 0.015137121194931658
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 880,
+                "observed": 0.11022727272727273,
+                "predicted": 0.1310328884026643
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 145,
+                "observed": 0.18620689655172415,
+                "predicted": 0.23877342705826213
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 32,
+                "observed": 0.3125,
+                "predicted": 0.3340068581190613
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 14,
+                "observed": 0.2857142857142857,
+                "predicted": 0.4567998636279462
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 5,
+                "observed": 0.2,
+                "predicted": 0.534190048611085
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 2,
+                "observed": 0.0,
+                "predicted": 0.6790892089649407
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 1,
+                "observed": 0.0,
+                "predicted": 0.7183994391060278
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 3,
+                "observed": 0.0,
+                "predicted": 0.8286273238653572
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "sex:1": {
+            "patients": 3430,
+            "hours": 131801,
+            "septic_patients": 271,
+            "positive_hours": 2586,
+            "auroc": 0.7381138946016428,
+            "sensitivity_hour": 0.6736272235112142,
+            "ppv": 0.04271806567105618,
+            "fpr_hour": 0.3021088882869636,
+            "alert_hours_per_100": 30.93982594972724,
+            "nonseptic_patients_alerted_fraction": 0.7625830959164293,
+            "early_case_sensitivity": 0.9188191881918819,
+            "median_warning_hours": 12,
+            "normalized_utility": 0.24150749692645232,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.0018616304785672299,
+            "brier": 0.01887674753420616,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 129630,
+                "observed": 0.01776594924014503,
+                "predicted": 0.01655469954188065
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 1706,
+                "observed": 0.12485345838218054,
+                "predicted": 0.13505278252791467
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 307,
+                "observed": 0.13355048859934854,
+                "predicted": 0.23909440359556752
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 89,
+                "observed": 0.1348314606741573,
+                "predicted": 0.3394966007914308
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 33,
+                "observed": 0.30303030303030304,
+                "predicted": 0.43680248012030887
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 16,
+                "observed": 0.0625,
+                "predicted": 0.5413336091041655
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 11,
+                "observed": 0.09090909090909091,
+                "predicted": 0.6483711932860399
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 5,
+                "observed": 0.4,
+                "predicted": 0.7599206786318916
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 4,
+                "observed": 0.75,
+                "predicted": 0.8314319609466098
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "unit:1": {
+            "patients": 1838,
+            "hours": 69308,
+            "septic_patients": 155,
+            "positive_hours": 1469,
+            "auroc": 0.7282307253897329,
+            "sensitivity_hour": 0.7004765146358066,
+            "ppv": 0.04125405925510163,
+            "fpr_hour": 0.3525110924394522,
+            "alert_hours_per_100": 35.98863046113003,
+            "nonseptic_patients_alerted_fraction": 0.8306595365418895,
+            "early_case_sensitivity": 0.9225806451612903,
+            "median_warning_hours": 11,
+            "normalized_utility": 0.22858460846084644,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.002320997266497219,
+            "brier": 0.020484886685468988,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 67939,
+                "observed": 0.019458632008124935,
+                "predicted": 0.0183791749038959
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 1080,
+                "observed": 0.09537037037037037,
+                "predicted": 0.1346616959167107
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 181,
+                "observed": 0.1270718232044199,
+                "predicted": 0.24204034855980683
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 66,
+                "observed": 0.18181818181818182,
+                "predicted": 0.33899482655945395
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 20,
+                "observed": 0.3,
+                "predicted": 0.4344607651147128
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 8,
+                "observed": 0.0,
+                "predicted": 0.546170124811847
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 9,
+                "observed": 0.1111111111111111,
+                "predicted": 0.6552518517169307
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 3,
+                "observed": 0.3333333333333333,
+                "predicted": 0.7572993874856716
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 2,
+                "observed": 0.5,
+                "predicted": 0.8405539905889716
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "unit:2": {
+            "patients": 1852,
+            "hours": 69976,
+            "septic_patients": 94,
+            "positive_hours": 910,
+            "auroc": 0.7373368537754778,
+            "sensitivity_hour": 0.6186813186813187,
+            "ppv": 0.030734796375150124,
+            "fpr_hour": 0.2570729447195436,
+            "alert_hours_per_100": 26.177546587401395,
+            "nonseptic_patients_alerted_fraction": 0.8122866894197952,
+            "early_case_sensitivity": 0.9148936170212766,
+            "median_warning_hours": 12.0,
+            "normalized_utility": 0.0638948728996148,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.004014153795724863,
+            "brier": 0.012516611256120417,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 69189,
+                "observed": 0.011360187313012185,
+                "predicted": 0.015028566231870495
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 592,
+                "observed": 0.14527027027027026,
+                "predicted": 0.13258261697380003
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 136,
+                "observed": 0.16176470588235295,
+                "predicted": 0.2376046349815431
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 32,
+                "observed": 0.21875,
+                "predicted": 0.333328884554624
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 17,
+                "observed": 0.4117647058823529,
+                "predicted": 0.44508124477119193
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 4,
+                "observed": 0.25,
+                "predicted": 0.534635247972653
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 3,
+                "observed": 0.0,
+                "predicted": 0.6576238762583315
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 1,
+                "observed": 1.0,
+                "predicted": 0.7491257825938025
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 2,
+                "observed": 0.0,
+                "predicted": 0.8312217894125427
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          },
+          "unit:unknown": {
+            "patients": 2362,
+            "hours": 92371,
+            "septic_patients": 192,
+            "positive_hours": 1830,
+            "auroc": 0.7584011089864611,
+            "sensitivity_hour": 0.6508196721311476,
+            "ppv": 0.05116638742105942,
+            "fpr_hour": 0.2439336875006903,
+            "alert_hours_per_100": 25.199467365298634,
+            "nonseptic_patients_alerted_fraction": 0.6073732718894009,
+            "early_case_sensitivity": 0.8854166666666666,
+            "median_warning_hours": 12.0,
+            "normalized_utility": 0.3060128388017131,
+            "abstention_fraction": 0.0,
+            "ece_10_bins": 0.003798569938568461,
+            "brier": 0.01900155878976206,
+            "calibration_bins": [
+              {
+                "low": 0.0,
+                "high": 0.1,
+                "n": 91274,
+                "observed": 0.018395161820452702,
+                "predicted": 0.014819501758081239
+              },
+              {
+                "low": 0.1,
+                "high": 0.2,
+                "n": 914,
+                "observed": 0.1323851203501094,
+                "predicted": 0.13324447259127992
+              },
+              {
+                "low": 0.2,
+                "high": 0.3,
+                "n": 135,
+                "observed": 0.17037037037037037,
+                "predicted": 0.23630070652201737
+              },
+              {
+                "low": 0.3,
+                "high": 0.4,
+                "n": 23,
+                "observed": 0.13043478260869565,
+                "predicted": 0.34187974224240736
+              },
+              {
+                "low": 0.4,
+                "high": 0.5,
+                "n": 10,
+                "observed": 0.1,
+                "predicted": 0.455408347135692
+              },
+              {
+                "low": 0.5,
+                "high": 0.6,
+                "n": 9,
+                "observed": 0.1111111111111111,
+                "predicted": 0.536042888704076
+              },
+              {
+                "low": 0.6,
+                "high": 0.7,
+                "n": 1,
+                "observed": 0.0,
+                "predicted": 0.6201232498489502
+              },
+              {
+                "low": 0.7,
+                "high": 0.8,
+                "n": 2,
+                "observed": 0.0,
+                "predicted": 0.7484894436073346
+              },
+              {
+                "low": 0.8,
+                "high": 0.9,
+                "n": 3,
+                "observed": 0.6666666666666666,
+                "predicted": 0.822686085126494
+              },
+              {
+                "low": 0.9,
+                "high": 1.0,
+                "n": 0,
+                "observed": null,
+                "predicted": null
+              }
+            ],
+            "adequate_for_sensitivity_gate": true
+          }
+        },
+        "bootstrap": {
+          "replicates": 1000,
+          "valid_utility_replicates": 1000,
+          "utility_delta_vs_sirs_ci95": [
+            0.1495401205201431,
+            0.22158619882128203
+          ],
+          "sensitivity_delta_vs_sirs_ci95": [
+            0.12609542356377798,
+            0.20206896551724138
+          ],
+          "method": "paired patient percentile bootstrap; fixed model"
+        }
+      },
+      "threshold": 0.023247913390971896
+    }
+  }
+}

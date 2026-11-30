@@ -1,5 +1,27 @@
 # Cross-Hospital Generalization of a Sepsis Early-Warning Classifier
 
+## Completed final exploratory analyses
+
+The current synthesis is [reports/final/final_report.pdf](reports/final/final_report.pdf), with editable LaTeX and build instructions in that folder. See [final project summary](docs/final_project_summary.md), [full findings](results/final_exploratory/findings.md), and [analysis protocol](docs/final_analysis_protocol.md). Historical milestone/results are preserved.
+
+The final analyses add independent-patient transfer-gap intervals, patient-clustered subgroup/calibration uncertainty, recorded-availability comparisons, and a controlled frozen-model vital-dropout experiment. All are exploratory because Hospital B was inspected earlier. They support a bounded transfer-failure conclusion, not clinical reliance or causal attribution to evaluation design.
+
+Reproduce from the repository root after installing `requirements.txt` and downloading the data:
+
+```bash
+python -m unittest discover -s tests -v
+python stress_test.py --data data --root results/priorities_20261026 --out results/reproduced_final
+python verify_final_inputs.py --root results/priorities_20261026 --out results/reproduced_final
+python final_analysis.py --root results/priorities_20261026 --metadata results/reproduced_final/patient_metadata.json --out results/reproduced_final --bootstrap 1000
+MPLCONFIGDIR=/tmp/sepsis_mpl python finalize_figures.py --out results/reproduced_final
+python verify_final_results.py --root results/priorities_20261026 --out results/reproduced_final
+```
+
+This reads saved fits/predictions and all raw PSV files, without refitting or retuning. The stress run evaluates seed42 A test and B, with one deterministic nested dropout mask per patient. Zero-dropout results must match saved evaluations. `stress_test.py` reuses `patient_metadata.json` when it exists; use a fresh output directory for a new data audit. `verify_final_inputs.py` requires the full 40,336-patient released dataset and verifies original hashes. `build_final_tables.py` uses the recorded `results/final_exploratory` evidence; to build from a new reproduction, compare JSON first and explicitly change its input path. Figures and JSON are deterministic except PDF build metadata.
+
+`inference.json` contains all 1,000-replicate pointwise intervals, valid-replicate counts, subgroup sample sizes and calibration-bin support. `case_mix.json` has all 34 observation frequencies; `stress.json` has both models' sensitivity, utility, alert burden and coverage at every severity. SD across seeds and bootstrap confidence intervals represent different uncertainty sources. Unit indicators are not verified equivalent clinical units. Full suppression means zero gated service, not a validated safe fallback.
+
+
 CS 4824 research project comparing a partial SIRS-style rule and regularized logistic regression on the public PhysioNet/Computing in Cardiology Challenge 2019 ICU dataset. The primary experiment develops a model on Hospital A and applies the unchanged model to Hospital B. A separate pooled A+B random-split experiment supplies a comparison regime.
 
 **Current evidence:** model utility deteriorates on Hospital B across three seeds. A revised missingness gate activates but does not demonstrate a utility benefit. These retrospective experiments do not establish support for clinical deployment. The revised analysis is exploratory because B was inspected before the missingness revision.

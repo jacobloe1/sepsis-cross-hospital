@@ -1,0 +1,419 @@
+{
+  "exploratory": true,
+  "seed": 42,
+  "mask_seed": 20261130,
+  "levels": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "mechanism": "nested independent observation dropout of seven vitals; one mask realization; frozen A-only fit and threshold",
+  "cohorts": {
+    "A_test": [
+      {
+        "dropout_probability": 0,
+        "models": {
+          "logistic": {
+            "utility": 0.22941997260519634,
+            "sensitivity_hour": 0.6725214676034348,
+            "early_case_sensitivity": 0.895910780669145,
+            "alert_hours_per_100": 35.37723817782992,
+            "coverage": 1.0,
+            "patients": 3051,
+            "hours": 117618
+          },
+          "logistic_abstain": {
+            "utility": 0.22051666090607827,
+            "sensitivity_hour": 0.6565183450429352,
+            "early_case_sensitivity": 0.8847583643122676,
+            "alert_hours_per_100": 34.85350881667772,
+            "coverage": 0.9682276522301009,
+            "patients": 3051,
+            "hours": 117618
+          },
+          "sirs": {
+            "utility": 0.07207138010932401,
+            "sensitivity_hour": 0.5128805620608899,
+            "early_case_sensitivity": 0.7955390334572491,
+            "alert_hours_per_100": 34.277066435409544,
+            "coverage": 1.0,
+            "patients": 3051,
+            "hours": 117618
+          }
+        },
+        "gate_minus_raw_utility": {
+          "point": -0.008903311699118066,
+          "ci95": [
+            -0.021089441410014946,
+            0.0007074094833000591
+          ],
+          "valid_replicates": 1000
+        }
+      },
+      {
+        "dropout_probability": 0.25,
+        "models": {
+          "logistic": {
+            "utility": 0.19437382387956725,
+            "sensitivity_hour": 0.6440281030444965,
+            "early_case_sensitivity": 0.9368029739776952,
+            "alert_hours_per_100": 35.38744069785237,
+            "coverage": 1.0,
+            "patients": 3051,
+            "hours": 117618
+          },
+          "logistic_abstain": {
+            "utility": 0.18316371596451733,
+            "sensitivity_hour": 0.6116315378610461,
+            "early_case_sensitivity": 0.8996282527881041,
+            "alert_hours_per_100": 33.93698243466136,
+            "coverage": 0.9390314407658692,
+            "patients": 3051,
+            "hours": 117618
+          },
+          "sirs": {
+            "utility": 0.08508647285482096,
+            "sensitivity_hour": 0.516783762685402,
+            "early_case_sensitivity": 0.7695167286245354,
+            "alert_hours_per_100": 33.65216208403476,
+            "coverage": 1.0,
+            "patients": 3051,
+            "hours": 117618
+          }
+        },
+        "gate_minus_raw_utility": {
+          "point": -0.011210107915049922,
+          "ci95": [
+            -0.026045134831150594,
+            0.001006670061842555
+          ],
+          "valid_replicates": 1000
+        }
+      },
+      {
+        "dropout_probability": 0.5,
+        "models": {
+          "logistic": {
+            "utility": 0.177360881754293,
+            "sensitivity_hour": 0.6116315378610461,
+            "early_case_sensitivity": 0.929368029739777,
+            "alert_hours_per_100": 34.27961706541516,
+            "coverage": 1.0,
+            "patients": 3051,
+            "hours": 117618
+          },
+          "logistic_abstain": {
+            "utility": 0.166443923857804,
+            "sensitivity_hour": 0.5523028883684621,
+            "early_case_sensitivity": 0.8698884758364313,
+            "alert_hours_per_100": 30.798007107755616,
+            "coverage": 0.867826353109218,
+            "patients": 3051,
+            "hours": 117618
+          },
+          "sirs": {
+            "utility": 0.0832379635674702,
+            "sensitivity_hour": 0.49804839968774395,
+            "early_case_sensitivity": 0.7360594795539034,
+            "alert_hours_per_100": 32.28502440102705,
+            "coverage": 1.0,
+            "patients": 3051,
+            "hours": 117618
+          }
+        },
+        "gate_minus_raw_utility": {
+          "point": -0.010916957896488999,
+          "ci95": [
+            -0.030065110537257463,
+            0.0058874873275047805
+          ],
+          "valid_replicates": 1000
+        }
+      },
+      {
+        "dropout_probability": 0.75,
+        "models": {
+          "logistic": {
+            "utility": 0.1848906127987519,
+            "sensitivity_hour": 0.5761124121779859,
+            "early_case_sensitivity": 0.862453531598513,
+            "alert_hours_per_100": 31.123637538472003,
+            "coverage": 1.0,
+            "patients": 3051,
+            "hours": 117618
+          },
+          "logistic_abstain": {
+            "utility": 0.11960520757325581,
+            "sensitivity_hour": 0.3430913348946136,
+            "early_case_sensitivity": 0.6802973977695167,
+            "alert_hours_per_100": 18.056760019724873,
+            "coverage": 0.538744069785237,
+            "patients": 3051,
+            "hours": 117618
+          },
+          "sirs": {
+            "utility": 0.07344496076398283,
+            "sensitivity_hour": 0.4129586260733802,
+            "early_case_sensitivity": 0.6431226765799256,
+            "alert_hours_per_100": 26.575864238466902,
+            "coverage": 1.0,
+            "patients": 3051,
+            "hours": 117618
+          }
+        },
+        "gate_minus_raw_utility": {
+          "point": -0.0652854052254961,
+          "ci95": [
+            -0.10261128754038384,
+            -0.03011525426658383
+          ],
+          "valid_replicates": 1000
+        }
+      },
+      {
+        "dropout_probability": 1,
+        "models": {
+          "logistic": {
+            "utility": 0.22592009421764844,
+            "sensitivity_hour": 0.5226385636221702,
+            "early_case_sensitivity": 0.7657992565055762,
+            "alert_hours_per_100": 24.01673213283681,
+            "coverage": 1.0,
+            "patients": 3051,
+            "hours": 117618
+          },
+          "logistic_abstain": {
+            "utility": 0.0,
+            "sensitivity_hour": 0.0,
+            "early_case_sensitivity": 0.0,
+            "alert_hours_per_100": 0.0,
+            "coverage": 0.0,
+            "patients": 3051,
+            "hours": 117618
+          },
+          "sirs": {
+            "utility": -0.005959010202644736,
+            "sensitivity_hour": 0.0234192037470726,
+            "early_case_sensitivity": 0.05204460966542751,
+            "alert_hours_per_100": 2.204594534850108,
+            "coverage": 1.0,
+            "patients": 3051,
+            "hours": 117618
+          }
+        },
+        "gate_minus_raw_utility": {
+          "point": -0.22592009421764844,
+          "ci95": [
+            -0.27788746298799744,
+            -0.16749714024161516
+          ],
+          "valid_replicates": 1000
+        }
+      }
+    ],
+    "B_transfer": [
+      {
+        "dropout_probability": 0,
+        "models": {
+          "logistic": {
+            "utility": 0.06076861759205459,
+            "sensitivity_hour": 0.5530612244897959,
+            "early_case_sensitivity": 0.7670753064798599,
+            "alert_hours_per_100": 25.013681192133806,
+            "coverage": 1.0,
+            "patients": 20000,
+            "hours": 761995
+          },
+          "logistic_abstain": {
+            "utility": 0.06007511420425057,
+            "sensitivity_hour": 0.5482374768089053,
+            "early_case_sensitivity": 0.7653239929947461,
+            "alert_hours_per_100": 24.82286629177357,
+            "coverage": 0.9646362508940347,
+            "patients": 20000,
+            "hours": 761995
+          },
+          "sirs": {
+            "utility": -0.015900910568109144,
+            "sensitivity_hour": 0.4962894248608534,
+            "early_case_sensitivity": 0.7688266199649737,
+            "alert_hours_per_100": 25.513290769624472,
+            "coverage": 1.0,
+            "patients": 20000,
+            "hours": 761995
+          }
+        },
+        "gate_minus_raw_utility": {
+          "point": -0.0006935033878040231,
+          "ci95": [
+            -0.003090276527336797,
+            0.001220641869241344
+          ],
+          "valid_replicates": 1000
+        }
+      },
+      {
+        "dropout_probability": 0.25,
+        "models": {
+          "logistic": {
+            "utility": 0.027554036238771017,
+            "sensitivity_hour": 0.5275510204081633,
+            "early_case_sensitivity": 0.8309982486865148,
+            "alert_hours_per_100": 25.313420691736823,
+            "coverage": 1.0,
+            "patients": 20000,
+            "hours": 761995
+          },
+          "logistic_abstain": {
+            "utility": 0.027358126130545248,
+            "sensitivity_hour": 0.5171614100185529,
+            "early_case_sensitivity": 0.8231173380035026,
+            "alert_hours_per_100": 24.860661815366242,
+            "coverage": 0.9429313840641999,
+            "patients": 20000,
+            "hours": 761995
+          },
+          "sirs": {
+            "utility": -0.01462059662139412,
+            "sensitivity_hour": 0.4826530612244898,
+            "early_case_sensitivity": 0.7311733800350263,
+            "alert_hours_per_100": 24.83467739289628,
+            "coverage": 1.0,
+            "patients": 20000,
+            "hours": 761995
+          }
+        },
+        "gate_minus_raw_utility": {
+          "point": -0.00019591010822576915,
+          "ci95": [
+            -0.0035106376951335883,
+            0.002673037323828457
+          ],
+          "valid_replicates": 1000
+        }
+      },
+      {
+        "dropout_probability": 0.5,
+        "models": {
+          "logistic": {
+            "utility": 0.027523377379893806,
+            "sensitivity_hour": 0.500556586270872,
+            "early_case_sensitivity": 0.819614711033275,
+            "alert_hours_per_100": 23.945301478356157,
+            "coverage": 1.0,
+            "patients": 20000,
+            "hours": 761995
+          },
+          "logistic_abstain": {
+            "utility": 0.026513474568476404,
+            "sensitivity_hour": 0.47430426716141,
+            "early_case_sensitivity": 0.8029772329246935,
+            "alert_hours_per_100": 22.803036765333104,
+            "coverage": 0.8904362889520272,
+            "patients": 20000,
+            "hours": 761995
+          },
+          "sirs": {
+            "utility": -0.011685624061072578,
+            "sensitivity_hour": 0.4554730983302412,
+            "early_case_sensitivity": 0.691768826619965,
+            "alert_hours_per_100": 23.39451046266708,
+            "coverage": 1.0,
+            "patients": 20000,
+            "hours": 761995
+          }
+        },
+        "gate_minus_raw_utility": {
+          "point": -0.001009902811417402,
+          "ci95": [
+            -0.006704591172615386,
+            0.0038914215659582568
+          ],
+          "valid_replicates": 1000
+        }
+      },
+      {
+        "dropout_probability": 0.75,
+        "models": {
+          "logistic": {
+            "utility": 0.06097280559217704,
+            "sensitivity_hour": 0.46614100185528756,
+            "early_case_sensitivity": 0.7539404553415061,
+            "alert_hours_per_100": 20.70682878496578,
+            "coverage": 1.0,
+            "patients": 20000,
+            "hours": 761995
+          },
+          "logistic_abstain": {
+            "utility": 0.0384649109360143,
+            "sensitivity_hour": 0.31539888682745826,
+            "early_case_sensitivity": 0.637478108581436,
+            "alert_hours_per_100": 14.18591985511716,
+            "coverage": 0.6070919100519032,
+            "patients": 20000,
+            "hours": 761995
+          },
+          "sirs": {
+            "utility": 0.012174939448753749,
+            "sensitivity_hour": 0.38098330241187384,
+            "early_case_sensitivity": 0.5919439579684763,
+            "alert_hours_per_100": 18.514032244306065,
+            "coverage": 1.0,
+            "patients": 20000,
+            "hours": 761995
+          }
+        },
+        "gate_minus_raw_utility": {
+          "point": -0.022507894656162743,
+          "ci95": [
+            -0.03646541372535729,
+            -0.008328993307737922
+          ],
+          "valid_replicates": 1000
+        }
+      },
+      {
+        "dropout_probability": 1,
+        "models": {
+          "logistic": {
+            "utility": 0.10283931692062705,
+            "sensitivity_hour": 0.42727272727272725,
+            "early_case_sensitivity": 0.5647985989492119,
+            "alert_hours_per_100": 16.79367974855478,
+            "coverage": 1.0,
+            "patients": 20000,
+            "hours": 761995
+          },
+          "logistic_abstain": {
+            "utility": 0.0,
+            "sensitivity_hour": 0.0,
+            "early_case_sensitivity": 0.0,
+            "alert_hours_per_100": 0.0,
+            "coverage": 0.0,
+            "patients": 20000,
+            "hours": 761995
+          },
+          "sirs": {
+            "utility": 0.01865867492411931,
+            "sensitivity_hour": 0.03979591836734694,
+            "early_case_sensitivity": 0.06042031523642732,
+            "alert_hours_per_100": 1.1116870845609224,
+            "coverage": 1.0,
+            "patients": 20000,
+            "hours": 761995
+          }
+        },
+        "gate_minus_raw_utility": {
+          "point": -0.10283931692062705,
+          "ci95": [
+            -0.13327362298014614,
+            -0.07510127404778905
+          ],
+          "valid_replicates": 1000
+        }
+      }
+    ]
+  }
+}

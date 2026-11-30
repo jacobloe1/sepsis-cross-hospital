@@ -1,0 +1,97 @@
+\documentclass{article}
+\usepackage[preprint,main]{neurips_2026}
+\usepackage[T1]{fontenc}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage[utf8]{inputenc}
+\usepackage{booktabs,tabularx,amsmath,graphicx}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\title{Cross-Hospital Generalization of a Sepsis Early-Warning Classifier}
+\author{Trisha Bajpai \qquad Basmala Metwally \qquad Jacob Loe\\Virginia Tech --- CS 4824 Experimental Synthesis}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+On PhysioNet 2019, capped logistic regression beats a partial SIRS rule but loses about 69\% of normalized utility on hospital transfer. Patient-bootstrap analyses support the gap and identify subgroup/calibration weaknesses. Exploratory vital-dropout tests reveal that withholding predictions can reduce utility. Current evidence does not support clinical reliance across hospitals.
+\end{abstract}
+\section{Question and implemented experiment}
+\textbf{Thesis:} Better performance than a partial clinical rule and within-hospital evaluation do not establish reliable cross-hospital sepsis warnings. Intended use is prioritization for clinician review; diagnosis/treatment remain human decisions. This is replication and diagnosis of hospital generalization \citep{reyna2020,nestor2019}.
+
+PhysioNet supplies 20,336 A and 20,000 B patients \citep{data2019}. Labels are already advanced six hours; we do not shift them again. Seeds 7, 42, and 2026 split A patients 60/15/10/15\% into training/calibration/tuning/test, stratified by ever-positive status (3,051 test patients). No B patients develop the A-only fit. A separate pooled model includes B development data, with hospital/status strata and 6,052 test patients.
+
+We used the proposal's \textbf{planned logistic fallback}; trees are unimplemented. The 108 features comprise current/last/missingness values for 34 physiological variables plus six demographic/time fields. Causal filling, training medians/standardization, and clipping at $\pm10$ precede 15 SGD epochs (L2=0.001). \textbf{Preprocessing and base fitting are capped at 50,000 training hours}; separate calibration/evaluation are uncapped.
+
+Partial SIRS requires two criteria: HR$>90$; Temp$<36$ or $>38$; Resp$>20$ or PaCO$_2<32$; WBC$<4$ or $>12$. Unknowns do not count; bands are absent. Vitals expire after six hours, blood tests after 24; clinical review is outstanding. A-tuning conservatively matches the proxy's label-negative-hour false-positive rate, then freezes the model threshold. Equal clinical burden is not guaranteed.
+
+\section{Transfer evidence}
+\input{transfer_table.tex}
+\newpage
+\section{Exploratory diagnoses and uncertainty}
+Mean A utility is $0.2460\pm0.0239$, versus $0.0756\pm0.0174$ on B (sample SD across seeds). SIRS averages 0.0794 on A and $-0.0159$ on B; paired bootstrap intervals for B improvement over SIRS exclude zero in all fits. Utility matches the official scorer \citep{scorer}. \textbf{SD is not a confidence interval}; seeds vary fitting/splitting and share B patients.
+
+Follow-up analyses were specified \emph{after B inspection}; none restores an untouched test. We use 1,000 whole-patient resamples and fixed fits/thresholds. A/B patients are independently resampled for transfer gaps; subgroup comparisons reuse cohort draws for group and overall. Percentile intervals are pointwise, without retraining or multiple-comparison uncertainty. Three seeds are not three independent hospitals.
+
+\paragraph{Case mix and recorded availability.}
+Ever-positive prevalence is 8.80\% on A versus 5.71\% on B; positive-hour prevalence is 2.17\% versus 1.41\%. Median age is 64.67 versus 62, and median physiological completeness 19.98\% versus 19.28\%. Seed-42 A test prevalence is 8.82\%. DBP appears in 51.9\% versus 86.1\% of hours, FiO$_2$ in 14.2\% versus 2.3\%, and respiration in 90.2\% versus 78.9\%. These measure recorded availability, not clinical sampling events, and suggest explanations without establishing causation.
+
+\paragraph{Subgroup failure.}
+B unit-2 contains 6,982 patients, including 428 ever-positive stays. All fits show a sensitivity deficit; two intervals lie beyond the proposed ten-percentage-point limit. Unit codes are dataset indicators, without verified clinical correspondence across hospitals. Full age/sex/unit/completeness results and hourly/early-case sensitivity intervals are in the artifacts. Overlapping, pointwise comparisons do not certify fairness.
+\input{subgroup_table.tex}
+
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.80\linewidth]{../../results/final_exploratory/calibration.png}
+\caption{Seed-42 calibration: patient-bootstrap intervals, distinct patient counts on sparse bins, and hourly support. The diagonal denotes perfect calibration.}
+\end{figure}
+
+B's 0.30--0.40 bin predicts 34.0\% versus 10.0\% observed (95\% interval 5.4--17.6\%; 521 hours, 45 patients). Low overall ECE hides this failure. Near the threshold, $[0.5t,2t)$, predicted risk is 1.53\% versus 1.29\% observed. Sparse bins remain uncertain; acceptable calibration across groups is unestablished.
+
+\newpage
+\section{Missingness failure and stress test}
+The original raw-missingness gate never activated: training's 95th percentile was 1.0 and withholding required exceeding it. The exploratory revision uses seven vitals in the current/previous five hours. It withholds when none is recent or missingness exceeds training's conditional 95th percentile (cutoff $2/7$). On unchanged B, coverage is 96.46\%; gate-minus-raw utility intervals include zero in all fits.
+
+For the frozen seed-42 fit, we suppress seven vital observations at nested probabilities 0/25/50/75/100\%, recomputing features, gate, and SIRS. Other inputs/labels stay fixed; all A-test/B patients remain in denominators. Each patient has one deterministic independent-dropout mask shared across levels. Zero-dropout metrics match saved results within $10^{-10}$.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.88\linewidth]{../../results/final_exploratory/dropout_stress.png}
+\caption{Exploratory frozen-fit dropout. Withheld predictions count as no alert; coverage is separate from utility. One mask realization excludes mask uncertainty.}
+\end{figure}
+
+\input{stress_interpretation.tex}
+
+\section{Conclusion and survey connection}
+Logistic regression improves on partial SIRS yet shows transfer, subgroup and calibration failures. Pooled random utility averages 0.2094, above B transfer, but B development exposure/case mix differ: this does not isolate a causal splitting-strategy effect. Utility also has cohort-specific normalization. \textbf{Clinical reliance and a generally beneficial abstention policy are unsupported.}
+
+\textbf{Survey case/matrix:} Clinical ML; ICU review prioritization; A development/holdout, B transfer and separate pooled split; logistic/partial SIRS; hospital/dropout shifts; utility, sensitivity, calibration, coverage, patient-bootstrap uncertainty; clinician retains diagnosis/treatment. Test transfer and withholding consequences before reliance.
+
+Only two hospitals, capped training, no clinical/prospective review or fresh B validation limit inference. Dropout is independent suppression, not a validated hospital mechanism. Trees, cap/convergence sensitivity and cooldowns remain unimplemented. Stronger validation needs fresh hospital/time data with policies fixed in advance.
+
+\section{Contributions and artifacts}
+Jacob: acquisition, ingestion/documentation, classifier/calibration, original baseline. Trisha: preprocessing/SIRS. Basmala: evaluation/abstention/reproducibility. Jacob confirmed these roles. New analyses/report used AI assistance in Jacob's session, not independent work attributed to teammates. Team review/submission remain outstanding. Reproducible code, protocol, results and tests: \url{https://github.com/jacobloe1/sepsis-cross-hospital}.
+\clearpage
+\begin{thebibliography}{9}
+\bibitem[Reyna et~al.(2020)]{reyna2020}
+M.~A. Reyna, C.~S. Josef, R.~Jeter, S.~P. Shashikumar, M.~B. Westover, S.~Nemati, G.~D. Clifford, and A.~Sharma.
+Early prediction of sepsis from clinical data: The PhysioNet/Computing in Cardiology Challenge 2019.
+\emph{Critical Care Medicine}, 48(2):210--217, 2020.
+\url{https://doi.org/10.1097/CCM.0000000000004145}.
+
+\bibitem[Nestor et~al.(2019)]{nestor2019}
+B.~Nestor, M.~B.~A. McDermott, W.~Boag, G.~Berner, T.~Naumann, M.~C. Hughes, A.~Goldenberg, and M.~Ghassemi.
+Feature robustness in non-stationary health records: Caveats to deployable model performance in common clinical machine learning tasks.
+\emph{Proceedings of Machine Learning Research}, 106:381--405, 2019.
+\url{https://proceedings.mlr.press/v106/nestor19a.html}.
+
+\bibitem[Reyna et~al.(2019)]{data2019}
+M.~Reyna et~al.
+Early Prediction of Sepsis from Clinical Data: The PhysioNet/Computing in Cardiology Challenge 2019, version 1.0.0.
+PhysioNet, 2019.
+\url{https://doi.org/10.13026/v64v-d857}.
+
+\bibitem[PhysioNet(2019)]{scorer}
+PhysioNet. Evaluation code for the PhysioNet/CinC Challenge 2019.
+\url{https://github.com/physionetchallenges/evaluation-2019}, 2019.
+The unmodified scorer and source hashes used here are retained in the project repository.
+\end{thebibliography}
+\end{document}

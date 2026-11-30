@@ -1,3 +1,5 @@
+> Historical milestone snapshot. Current completed analyses and conclusion: [final_project_summary.md](final_project_summary.md); final report: `reports/final/final_report.pdf`.
+
 # Current milestone report record
 
 The compiled report is [reports/milestone/milestone_report.pdf](../reports/milestone/milestone_report.pdf). It uses the unmodified official NeurIPS 2026 style, with three content pages and a fourth page containing only references. Editable LaTeX and build instructions are in the same folder. This record supersedes the initial synthetic-only milestone notes; the original experimental results remain unchanged.

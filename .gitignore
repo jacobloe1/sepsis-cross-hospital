@@ -27,3 +27,9 @@ reports/milestone/*.fls
 reports/milestone/*.fdb_latexmk
 reports/milestone/build_console.txt
 reports/milestone/page*.txt
+reports/final/*.aux
+reports/final/*.log
+reports/final/*.out
+reports/final/*.fls
+reports/final/*.fdb_latexmk
+reports/final/build_console.txt

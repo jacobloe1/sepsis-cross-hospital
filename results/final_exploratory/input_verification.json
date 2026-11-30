@@ -1,0 +1,14 @@
+{
+  "patient_hashes_matched": 40336,
+  "saved_manifest": "results/priorities_20261026/seed42/cohort_manifest.json",
+  "seed42_A_test_case_mix": {
+    "patients": 3051,
+    "septic_patients": 269,
+    "hours": 117618,
+    "patient_prevalence": 0.08816781383153065,
+    "hour_prevalence": 0.021782380247921236,
+    "age_median": 65.44,
+    "completeness_median": 0.20072239422084623,
+    "stay_hours_median": 38.0
+  }
+}
