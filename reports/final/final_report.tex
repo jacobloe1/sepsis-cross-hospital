@@ -44,11 +44,11 @@ B unit-2 contains 6,982 patients, including 428 ever-positive stays. All fits sh
 \caption{Seed-42 calibration: patient-bootstrap intervals, distinct patient counts on sparse bins, and hourly support. The diagonal denotes perfect calibration.}
 \end{figure}
 
-B's 0.30--0.40 bin predicts 34.0\% versus 10.0\% observed (95\% interval 5.4--17.6\%; 521 hours, 45 patients). Low overall ECE hides this failure. Near the threshold, $[0.5t,2t)$, predicted risk is 1.53\% versus 1.29\% observed. Sparse bins remain uncertain; acceptable calibration across groups is unestablished.
+B's 0.30--0.40 bin predicts 34.0\% versus 10.0\% observed (95\% interval 5.4--17.6\%; 521 hours, 45 patients). Low overall expected calibration error (ECE) hides this failure. Near the threshold, $[0.5t,2t)$, predicted risk is 1.53\% versus 1.29\% observed. Sparse bins remain uncertain; acceptable calibration across groups is unestablished.
 
 \newpage
 \section{Missingness failure and stress test}
-The original raw-missingness gate never activated: training's 95th percentile was 1.0 and withholding required exceeding it. The exploratory revision uses seven vitals in the current/previous five hours. It withholds when none is recent or missingness exceeds training's conditional 95th percentile (cutoff $2/7$). On unchanged B, coverage is 96.46\%; gate-minus-raw utility intervals include zero in all fits.
+The original raw-missingness gate never activated: training's 95th percentile was 1.0 and withholding required exceeding it. The exploratory revision uses seven vitals in the current/previous five hours. It withholds when none is recent or missingness exceeds training's conditional 95th percentile (cutoff $2/7$). Coverage is the share of hours receiving a model prediction. On unchanged B, coverage is 96.46\%; gate-minus-raw utility intervals include zero in all fits.
 
 For the frozen seed-42 fit, we suppress seven vital observations at nested probabilities 0/25/50/75/100\%, recomputing features, gate, and SIRS. Other inputs/labels stay fixed; all A-test/B patients remain in denominators. Each patient has one deterministic independent-dropout mask shared across levels. Zero-dropout metrics match saved results within $10^{-10}$.
 
@@ -71,17 +71,16 @@ Only two hospitals, capped training, no clinical/prospective review or fresh B v
 Jacob: acquisition, ingestion/documentation, classifier/calibration, original baseline. Trisha: preprocessing/SIRS. Basmala: evaluation/abstention/reproducibility. Jacob confirmed these roles. New analyses/report used AI assistance in Jacob's session, not independent work attributed to teammates. Team review/submission remain outstanding. Reproducible code, protocol, results and tests: \url{https://github.com/jacobloe1/sepsis-cross-hospital}.
 \clearpage
 \begin{thebibliography}{9}
-\bibitem[Reyna et~al.(2020)]{reyna2020}
-M.~A. Reyna, C.~S. Josef, R.~Jeter, S.~P. Shashikumar, M.~B. Westover, S.~Nemati, G.~D. Clifford, and A.~Sharma.
-Early prediction of sepsis from clinical data: The PhysioNet/Computing in Cardiology Challenge 2019.
-\emph{Critical Care Medicine}, 48(2):210--217, 2020.
-\url{https://doi.org/10.1097/CCM.0000000000004145}.
-
 \bibitem[Nestor et~al.(2019)]{nestor2019}
 B.~Nestor, M.~B.~A. McDermott, W.~Boag, G.~Berner, T.~Naumann, M.~C. Hughes, A.~Goldenberg, and M.~Ghassemi.
 Feature robustness in non-stationary health records: Caveats to deployable model performance in common clinical machine learning tasks.
 \emph{Proceedings of Machine Learning Research}, 106:381--405, 2019.
 \url{https://proceedings.mlr.press/v106/nestor19a.html}.
+
+\bibitem[PhysioNet(2019)]{scorer}
+PhysioNet. Evaluation code for the PhysioNet/CinC Challenge 2019.
+\url{https://github.com/physionetchallenges/evaluation-2019}, 2019.
+The unmodified scorer and source hashes used here are retained in the project repository.
 
 \bibitem[Reyna et~al.(2019)]{data2019}
 M.~Reyna et~al.
@@ -89,9 +88,10 @@ Early Prediction of Sepsis from Clinical Data: The PhysioNet/Computing in Cardio
 PhysioNet, 2019.
 \url{https://doi.org/10.13026/v64v-d857}.
 
-\bibitem[PhysioNet(2019)]{scorer}
-PhysioNet. Evaluation code for the PhysioNet/CinC Challenge 2019.
-\url{https://github.com/physionetchallenges/evaluation-2019}, 2019.
-The unmodified scorer and source hashes used here are retained in the project repository.
+\bibitem[Reyna et~al.(2020)]{reyna2020}
+M.~A. Reyna, C.~S. Josef, R.~Jeter, S.~P. Shashikumar, M.~B. Westover, S.~Nemati, G.~D. Clifford, and A.~Sharma.
+Early prediction of sepsis from clinical data: The PhysioNet/Computing in Cardiology Challenge 2019.
+\emph{Critical Care Medicine}, 48(2):210--217, 2020.
+\url{https://doi.org/10.1097/CCM.0000000000004145}.
 \end{thebibliography}
 \end{document}

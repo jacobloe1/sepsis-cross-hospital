@@ -1,5 +1,7 @@
 # Cross-Hospital Generalization of a Sepsis Early-Warning Classifier
 
+Our CS 4824 capstone project compares a partial SIRS-style rule and regularized logistic regression on the public PhysioNet/Computing in Cardiology Challenge 2019 ICU dataset. The primary experiment develops a model on Hospital A and applies the unchanged model to Hospital B. A separate pooled A+B random-split experiment supplies a comparison regime.
+
 ## Completed final exploratory analyses
 
 The current synthesis is [reports/final/final_report.pdf](reports/final/final_report.pdf), with editable LaTeX and build instructions in that folder. See [final project summary](docs/final_project_summary.md), [full findings](results/final_exploratory/findings.md), and [analysis protocol](docs/final_analysis_protocol.md). Historical milestone/results are preserved.
@@ -21,14 +23,11 @@ This reads saved fits/predictions and all raw PSV files, without refitting or re
 
 `inference.json` contains all 1,000-replicate pointwise intervals, valid-replicate counts, subgroup sample sizes and calibration-bin support. `case_mix.json` has all 34 observation frequencies; `stress.json` has both models' sensitivity, utility, alert burden and coverage at every severity. SD across seeds and bootstrap confidence intervals represent different uncertainty sources. Unit indicators are not verified equivalent clinical units. Full suppression means zero gated service, not a validated safe fallback.
 
-
-CS 4824 research project comparing a partial SIRS-style rule and regularized logistic regression on the public PhysioNet/Computing in Cardiology Challenge 2019 ICU dataset. The primary experiment develops a model on Hospital A and applies the unchanged model to Hospital B. A separate pooled A+B random-split experiment supplies a comparison regime.
-
 **Current evidence:** model utility deteriorates on Hospital B across three seeds. A revised missingness gate activates but does not demonstrate a utility benefit. These retrospective experiments do not establish support for clinical deployment. The revised analysis is exploratory because B was inspected before the missingness revision.
 
 ## Milestone report
 
-The **[milestone PDF](reports/milestone/milestone_report.pdf)** contains three NeurIPS-format content pages plus a references-only fourth page. [Editable source and build instructions](reports/milestone/README.md) are included. The report explains the logistic fallback, 50,000-hour cap, uncertainty, exploratory abstention revision, survey case/matrix, completion plan, and confirmed contributions.
+Here is our milestone report: **[milestone PDF](reports/milestone/milestone_report.pdf)**. [Editable source and build instructions](reports/milestone/README.md) are included. The report explains the logistic fallback, 50,000-hour cap, uncertainty, exploratory abstention revision, survey case/matrix, completion plan, and confirmed contributions.
 
 ## Recorded results
 
@@ -50,7 +49,6 @@ SD across three seeds is descriptive variation, **not a confidence interval**. S
 - [Exploratory revision protocol](docs/revision_protocol_20261026.md)
 - [Verification record](docs/followup_verification_20261026.md)
 
-The original summary retains its historical “unverified utility” warning; the later verification record above confirms those saved utilities against the unmodified official NumPy scorer. Original outputs were not rewritten.
 
 ![Transfer and abstention across three seeds](results/priorities_20261026/transfer_and_abstention.png)
 
@@ -229,4 +227,3 @@ Initial implementation, troubleshooting, follow-up computations, and milestone d
 - Nestor et al. (2019), *Feature robustness in non-stationary health records: Caveats to deployable model performance in common clinical machine learning tasks*. [PMLR 106](https://proceedings.mlr.press/v106/nestor19a.html).
 - [Official evaluation repository](https://github.com/physionetchallenges/evaluation-2019). Its unmodified source and BSD 2-Clause license are retained under `vendor/official/`.
 
-The Challenge publication already studied cross-hospital generalization. This project is a controlled replication/diagnosis; do not claim the first cross-hospital sepsis evaluation.

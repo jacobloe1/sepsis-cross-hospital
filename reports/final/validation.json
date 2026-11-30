@@ -8,7 +8,8 @@
   "software_tests_passed": 21,
   "integration_comparisons_passed": 504,
   "raw_patient_hashes_matched": 40336,
-  "pdf_sha256": "20e62f2b4768346c812fe85e1500e8b16b46833ebea30a49a63b42caf48d5d33",
+  "pdf_sha256": "600a263e8561ec07f1a86bf52724545f566e9af30a1ea7f44fa7b772274f02b5",
   "final_course_rubric_not_provided": true,
-  "team_review_and_submission_pending": true
+  "team_review_and_submission_pending": true,
+  "preserved_remote_revision": "7734eb3"
 }
